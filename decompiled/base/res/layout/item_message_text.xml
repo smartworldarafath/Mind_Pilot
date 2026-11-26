@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout app:orientation="vertical" app:layout_width="match_parent" app:layout_height="wrap_content" app:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res/android">
+    <LinearLayout app:gravity="end" app:orientation="horizontal" app:id="@id/layoutUserMessage" app:visibility="gone" app:layout_width="match_parent" app:layout_height="wrap_content" app:paddingStart="60.0dp" app:paddingEnd="16.0dp">
+        <LinearLayout app:gravity="end" app:orientation="vertical" app:layout_width="wrap_content" app:layout_height="wrap_content">
+            <TextView app:textSize="16.0sp" app:textColor="@android:color/white" app:id="@id/tvUserMessage" app:background="@color/Green30" app:layout_width="wrap_content" app:layout_height="wrap_content" app:maxWidth="280.0dp" app:text="用户消息示例" app:paddingHorizontal="16.0dp" app:paddingVertical="12.0dp" />
+            <TextView app:textSize="12.0sp" app:textColor="?android:textColorSecondary" app:id="@id/tvUserTimestamp" app:layout_width="wrap_content" app:layout_height="wrap_content" app:layout_marginTop="4.0dp" app:text="10:30 AM" />
+        </LinearLayout>
+        <ImageView app:id="@id/ivUserAvatar" app:layout_width="36.0dp" app:layout_height="36.0dp" app:src="@drawable/coui_back_arrow" app:contentDescription="用户头像" app:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <LinearLayout app:gravity="start" app:orientation="horizontal" app:id="@id/layoutAIMessage" app:visibility="gone" app:layout_width="match_parent" app:layout_height="wrap_content" app:paddingStart="16.0dp" app:paddingEnd="60.0dp">
+        <ImageView app:id="@id/ivAIAvatar" app:layout_width="36.0dp" app:layout_height="36.0dp" app:src="@drawable/coui_alert" app:contentDescription="AI头像" app:layout_marginEnd="8.0dp" />
+        <LinearLayout app:gravity="start" app:orientation="vertical" app:layout_width="wrap_content" app:layout_height="wrap_content">
+            <TextView app:textSize="16.0sp" app:textColor="?android:textColorPrimary" app:id="@id/tvAIMessage" app:background="#e6e2e2" app:layout_width="wrap_content" app:layout_height="wrap_content" app:maxWidth="280.0dp" app:text="AI回复示例" app:paddingHorizontal="16.0dp" app:paddingVertical="12.0dp" />
+            <TextView app:textSize="12.0sp" app:textColor="?android:textColorSecondary" app:id="@id/tvAITimestamp" app:layout_width="wrap_content" app:layout_height="wrap_content" app:layout_marginTop="4.0dp" app:text="10:30 AM" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

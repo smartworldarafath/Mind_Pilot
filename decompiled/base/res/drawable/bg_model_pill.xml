@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/function_chip_opaque_base" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/model_pill_default_color" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/model_pill_press_color" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/function_chip_opaque_base" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/model_pill_select_color" />
+                    <stroke android:width="@dimen/_1dp" android:color="?couiColorLabelQuaternary" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/function_chip_opaque_base" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="@dimen/_32dp" />
+                    <solid android:color="@color/model_pill_default_color" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

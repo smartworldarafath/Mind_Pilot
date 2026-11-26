@@ -1,0 +1,58 @@
+.class public final Lcom/oplus/dmp/sdk/search/bean/HitTermFilter;
+.super Lcom/oplus/dmp/sdk/search/bean/Filter;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation build Landroidx/annotation/Keep;
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(IID)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/oplus/dmp/sdk/search/bean/Filter;-><init>(Lrb0;)V
+
+    new-instance v0, Ljava/util/StringJoiner;
+
+    const-string v1, ","
+
+    invoke-direct {v0, v1}, Ljava/util/StringJoiner;-><init>(Ljava/lang/CharSequence;)V
+
+    invoke-static {p3, p4}, Ljava/lang/String;->valueOf(D)Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-virtual {v0, p3}, Ljava/util/StringJoiner;->add(Ljava/lang/CharSequence;)Ljava/util/StringJoiner;
+
+    move-result-object p3
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p3, p2}, Ljava/util/StringJoiner;->add(Ljava/lang/CharSequence;)Ljava/util/StringJoiner;
+
+    move-result-object p2
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ljava/util/StringJoiner;->add(Ljava/lang/CharSequence;)Ljava/util/StringJoiner;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/StringJoiner;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p0, p1}, Lcom/oplus/dmp/sdk/search/bean/Filter;->setParams(Ljava/lang/String;)V
+
+    return-void
+.end method

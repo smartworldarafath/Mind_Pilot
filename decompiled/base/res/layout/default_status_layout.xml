@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/webext_status_layer" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/default_status_loading" android:background="@color/default_panel_background" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.progressbar.COUICircleProgressBar android:layout_width="@dimen/coui_spinner_loading_height" android:layout_height="@dimen/coui_spinner_loading_height" android:forceDarkAllowed="false" app:anim_loop="true" app:couiStrokeWidth="2.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/default_loading_title" android:layout_below="@id/loadingView" android:layout_centerHorizontal="true" android:alpha="0.3" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/default_status_error" android:background="@color/default_panel_background" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/default_error_img" android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/default_error_img" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/text_black" android:id="@id/default_error_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:alpha="0.2" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/side_bar_fixed_entry_item" android:background="@drawable/bg_sidebar_list_item_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/side_bar_list_content_padding_horizontal" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/side_bar_fixed_entry_icon" android:layout_width="@dimen/_24dp" android:layout_height="@dimen/_24dp" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/_8dp" android:layout_marginVertical="@dimen/_12dp" />
+    <TextView android:textSize="@dimen/_16sp" android:textColor="@color/coui_color_label_primary" android:ellipsize="end" android:gravity="start" android:id="@id/side_bar_fixed_entry_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="OPPO Sans 4.0" android:textAlignment="viewStart" android:lineHeight="@dimen/_22sp" android:textFontWeight="500" />
+</LinearLayout>

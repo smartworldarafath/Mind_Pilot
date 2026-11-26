@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M7,7h34v34h-34z" />
+        <path android:fillColor="@color/coui_snackbar_subtitle_color_float" android:pathData="M13.168,11.164C12.892,10.887 12.443,10.887 12.166,11.164L11.165,12.166C10.888,12.442 10.888,12.891 11.165,13.167L11.666,13.668L21.997,24L11.665,34.332L11.165,34.832C10.888,35.109 10.888,35.557 11.165,35.834L12.166,36.836C12.443,37.112 12.891,37.112 13.168,36.836L13.669,36.335L24.001,26.003L34.332,36.335L34.833,36.836C35.11,37.112 35.558,37.112 35.835,36.836L36.837,35.834C37.113,35.557 37.113,35.109 36.837,34.832L36.336,34.331L26.004,24L36.335,13.668L36.836,13.167C37.113,12.891 37.113,12.442 36.836,12.166L35.835,11.164C35.558,10.887 35.11,10.887 34.833,11.164L34.332,11.665L24.001,21.996L13.669,11.665L13.168,11.164Z" android:fillType="evenOdd" />
+    </group>
+</vector>

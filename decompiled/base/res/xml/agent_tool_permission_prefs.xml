@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/agent_preference_header" android:selectable="false" />
+    <androidx.preference.Preference android:persistent="false" android:layout="@layout/agent_tool_permission_intro_preference" android:selectable="false" android:key="tool_permission_intro" android:summary="@string/agent_tool_permission_intro" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/agent_tool_permission_authorization" android:key="tool_permission_category" />
+</androidx.preference.PreferenceScreen>

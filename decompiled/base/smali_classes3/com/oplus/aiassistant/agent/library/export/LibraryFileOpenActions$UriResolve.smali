@@ -1,0 +1,43 @@
+.class interface abstract Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "UriResolve"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve$Error;,
+        Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve$Ready;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0008r\u0018\u00002\u00020\u0001:\u0002\u0002\u0003\u0082\u0001\u0002\u0004\u0005\u00a8\u0006\u0006\u00c0\u0006\u0003"
+    }
+    d2 = {
+        "Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve;",
+        "",
+        "Ready",
+        "Error",
+        "Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve$Error;",
+        "Lcom/oplus/aiassistant/agent/library/export/LibraryFileOpenActions$UriResolve$Ready;",
+        "aiAssistantAgent_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation

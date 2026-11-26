@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardView.COUIShadowCardView android:id="@id/lane_c_photo_card" android:layout_width="0.0dp" android:layout_height="0.0dp" app:couiCardBackgroundColor="@android:color/transparent" app:couiCardCornerRadius="8.0dp" app:couiStrokeColor="@color/coui_color_divider" app:couiStrokeWidth="1.0px" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/lane_c_photo_thumb" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:importantForAccessibility="no" android:forceDarkAllowed="false" />
+        <View android:id="@id/lane_c_photo_overlay" android:background="@color/agent_add_panel_image_overlay" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false" />
+    </com.coui.appcompat.cardView.COUIShadowCardView>
+    <FrameLayout android:id="@id/lane_c_photo_zoom_hit" android:paddingTop="@dimen/_6dp" android:visibility="gone" android:layout_width="@dimen/_22dp" android:layout_height="@dimen/_22dp" android:contentDescription="@string/agent_lane_c_photo_zoom" android:paddingStart="@dimen/_6dp" app:layout_constraintStart_toStartOf="@id/lane_c_photo_card" app:layout_constraintTop_toTopOf="@id/lane_c_photo_card">
+        <ImageView android:id="@id/lane_c_photo_zoom" android:layout_width="@dimen/_16dp" android:layout_height="@dimen/_16dp" android:src="@drawable/ic_lane_c_photo_zoom" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <com.coui.appcompat.checkbox.COUICheckBox android:id="@id/lane_c_photo_checkbox" android:focusable="false" android:clickable="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="4.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintBottom_toBottomOf="@id/lane_c_photo_card" app:layout_constraintEnd_toEndOf="@id/lane_c_photo_card" />
+</androidx.constraintlayout.widget.ConstraintLayout>

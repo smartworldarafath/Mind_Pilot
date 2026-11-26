@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="36.0dp" android:width="36.0dp" android:viewportWidth="36.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/tool_perm_icon_color" android:pathData="M18 0C27.9411 0 36 8.05887 36 18C36 27.9411 27.9411 36 18 36C8.05887 36 0 27.9411 0 18C0 8.05887 8.05887 0 18 0Z" android:fillAlpha="0.08" />
+    <path android:fillColor="@android:color/transparent" android:pathData="M22.6571 10.2933C24.6033 9.13456 26.0996 8.70707 26.6958 9.30332C27.2921 9.89957 26.8646 11.3958 25.7058 13.3421C24.5358 15.3108 22.5896 17.7521 20.1708 20.1708C17.7521 22.5896 15.3108 24.5358 13.3421 25.7058C11.3958 26.8645 9.89957 27.292 9.30332 26.6958C8.70706 26.0995 9.13459 24.6033 10.2933 22.657" android:strokeColor="@color/tool_perm_icon_color" android:strokeWidth="1.6" />
+    <path android:fillColor="@android:color/transparent" android:pathData="M27 18C27 19.62 26.5725 21.1388 25.8188 22.4438C25.0312 23.85 23.85 25.0313 22.4438 25.8188C21.1387 26.5725 19.62 27 18 27C13.0275 27 9 22.9725 9 18C9 16.38 9.42751 14.8612 10.1812 13.5562C10.9688 12.15 12.15 10.9687 13.5562 10.1812C14.8613 9.42748 16.38 9 18 9C22.9725 9 27 13.0275 27 18Z" android:strokeColor="@color/tool_perm_icon_color" android:strokeWidth="1.6" android:fillType="evenOdd" />
+</vector>

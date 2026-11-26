@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?couiColorMask" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardview.COUICardView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" app:cardBackgroundColor="?couiColorBackgroundElevated" app:cardCornerRadius="@dimen/share_overlay_card_radius" app:cardElevation="0.0dp">
+        <com.coui.appcompat.progressbar.COUICompProgressIndicator android:layout_gravity="center" android:id="@id/share_capture_loading_indicator" android:paddingTop="@dimen/share_overlay_padding_vertical" android:paddingBottom="@dimen/share_overlay_padding_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/share_overlay_padding_horizontal" android:paddingEnd="@dimen/share_overlay_padding_horizontal" app:couiLoadingType="large_animation_with_text_vertical" app:loadingTips="@string/share_generating_image" />
+    </com.coui.appcompat.cardview.COUICardView>
+</FrameLayout>

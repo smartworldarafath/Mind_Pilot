@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/statement_mindspace_cb" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/statement_consent_preference" android:background="@null" android:focusable="false" android:clickable="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start_tiny" android:paddingEnd="@dimen/support_preference_title_padding_end_tiny">
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_16dp" style="@style/PreferenceContent">
+            <com.coui.appcompat.textview.COUITextView android:id="@android:id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/novice_guide_connect_to_mind_space" style="@style/COUIPreferenceTitleStyle" />
+            <com.coui.appcompat.textview.COUITextView android:id="@android:id/summary" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@android:id/title" android:layout_alignStart="@android:id/title" style="@style/COUIPreferenceSummaryStyle" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@android:id/widget_frame" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.coui.appcompat.checkbox.COUICheckBox android:id="@id/coui_function_cb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/coui_btn_check" android:forceDarkAllowed="false" app:couiCheckBoxState="allSelected" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/statement_consent_row_divider" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_divider_height" android:importantForAccessibility="no" android:layout_marginHorizontal="@dimen/support_preference_title_padding_start" android:forceDarkAllowed="false" />
+</LinearLayout>

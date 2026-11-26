@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/web_sdk_global_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.platform.account.webview.widget.NetStatusErrorView android:id="@id/net_state_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/toolbar_layout" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <View android:layout_gravity="center_horizontal" android:id="@id/toolbar_divider" android:background="@color/web_sdk_toolbar_divide_color" android:layout_width="match_parent" android:layout_height="@dimen/web_sdk_divider_background_height" android:alpha="0.0" android:forceDarkAllowed="false" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+</FrameLayout>

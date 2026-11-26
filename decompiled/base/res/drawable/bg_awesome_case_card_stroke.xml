@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@android:color/transparent" />
+    <stroke android:width="@dimen/awesome_case_card_stroke_width" android:color="?couiColorDivider" />
+    <corners android:radius="@dimen/_12dp" />
+</shape>

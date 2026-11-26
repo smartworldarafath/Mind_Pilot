@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/export_manage_language_header_layout" android:selectable="false" android:key="export_app_manage_language_header" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="export_app_manage_language_list" />
+    <com.coui.appcompat.preference.COUIBottomPreference android:selectable="false" />
+</PreferenceScreen>

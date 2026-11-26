@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/agent_ops_card_corner" />
+    <solid android:color="@color/agent_ops_card_bg_secondary" />
+</shape>

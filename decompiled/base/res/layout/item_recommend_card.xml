@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:tag="layout/item_recommend_card_0" android:background="@drawable/bg_recommend_query_card" android:paddingTop="@dimen/_20dp" android:paddingBottom="@dimen/_24dp" android:layout_width="@dimen/recommend_card_width" android:layout_height="@dimen/recommend_card_height" android:paddingStart="@dimen/_14dp" android:paddingEnd="@dimen/recommend_card_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="start|top" android:id="@id/recommend_card_avatar_image" android:layout_width="@dimen/_32dp" android:layout_height="@dimen/_32dp" android:src="@drawable/mind_pilot_icon" android:contentDescription="@string/oppo_ai_name" />
+    <TextView android:textSize="@dimen/_12dp" android:textColor="#1a3300" android:ellipsize="end" android:layout_gravity="start|bottom" android:id="@id/recommend_card_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_18dp" android:textFontWeight="500" />
+</FrameLayout>

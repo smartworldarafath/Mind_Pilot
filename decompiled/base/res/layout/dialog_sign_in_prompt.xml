@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/_24dp" android:paddingBottom="@dimen/_16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_16dp" android:paddingEnd="@dimen/_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/_18sp" android:textColor="@color/sign_in_prompt_title_text" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/clear_current_chat" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_26dp" android:textFontWeight="600" />
+    <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/_14sp" android:textColor="@color/sign_in_prompt_desc_text" android:gravity="start" android:id="@id/tvMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12dp" android:text="@string/clear_current_chat_desc" android:fontFamily="OPPO Sans 4.0" android:textAlignment="viewStart" android:lineHeight="@dimen/_20dp" android:textFontWeight="400" />
+</LinearLayout>

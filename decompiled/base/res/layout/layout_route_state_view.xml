@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/route_state_running_view" android:layout_width="@dimen/_14dp" android:layout_height="@dimen/_14dp" android:layout_marginStart="@dimen/_6dp" app:lottie_cacheComposition="true" app:lottie_loop="false" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_4dp" android:layout_marginEnd="@dimen/_8dp">
+        <TextView android:textSize="@dimen/_12sp" android:textColor="@color/coui_color_label_primary_variant" android:id="@id/route_state_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_16sp" android:textFontWeight="400" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="bottom" android:id="@id/route_state_loading_lottie" android:visibility="visible" android:layout_width="@dimen/_20dp" android:layout_height="@dimen/_6dp" android:contentDescription="@string/loading" app:lottie_autoPlay="false" app:lottie_loop="true" app:lottie_rawRes="@raw/route_loading" />
+    </LinearLayout>
+    <ImageView android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sources_arrow" android:contentDescription="@string/reasons" android:layout_marginEnd="@dimen/_8dp" />
+</merge>

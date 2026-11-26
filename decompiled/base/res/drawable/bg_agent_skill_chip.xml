@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="32.0dp" />
+                    <solid android:color="@color/function_chip_opaque_base" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="32.0dp" />
+                    <solid android:color="@color/agent_skill_chip_default_bg" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="32.0dp" />
+                    <solid android:color="@color/agent_skill_chip_press_bg" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="32.0dp" />
+                    <solid android:color="@color/function_chip_opaque_base" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="32.0dp" />
+                    <solid android:color="@color/agent_skill_chip_default_bg" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

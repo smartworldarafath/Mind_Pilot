@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@drawable/coui_window_bg_with_card" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:navigationIcon="@drawable/coui_back_arrow" app:supportTitle="@string/agent_mode_usage_title" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/Widget.COUI.Toolbar" />
+    <com.coui.appcompat.segmentbutton.COUISegmentButtonLayout android:layout_gravity="center_horizontal" android:id="@id/usage_segment_button" android:layout_width="match_parent" android:translationZ="@dimen/_1dp" android:layout_marginHorizontal="@dimen/_16dp" android:layout_marginVertical="@dimen/_6dp" style="@style/SegmentButton" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/usage_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

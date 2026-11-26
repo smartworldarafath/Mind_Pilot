@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/deliverable_download_overlay" android:background="@drawable/bg_agent_staging_file_upload_overlay" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.progressbar.COUICircularProgressBar android:layout_gravity="center" android:id="@id/deliverable_download_progress" android:visibility="gone" android:layout_width="@dimen/agent_deliverable_progress_size" android:layout_height="@dimen/agent_deliverable_progress_size" app:couiCircularProgressBarColor="@android:color/white" app:couiCircularProgressBarSize="medium_size" app:couiCircularProgressBarTrackColor="@color/agent_staging_progress_track" app:couiCircularProgressBarType="on_image" />
+    <ImageView android:layout_gravity="center" android:id="@id/deliverable_download_failed" android:visibility="gone" android:layout_width="@dimen/agent_deliverable_fail_size" android:layout_height="@dimen/agent_deliverable_fail_size" android:src="@drawable/ic_agent_staging_fail" android:importantForAccessibility="no" />
+</FrameLayout>

@@ -1,0 +1,82 @@
+.class final Lorg/apache/commons/codec/language/bm/Languages$2;
+.super Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/commons/codec/language/bm/Languages;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public contains(Ljava/lang/String;)Z
+    .locals 0
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public getAny()Ljava/lang/String;
+    .locals 1
+
+    new-instance p0, Ljava/util/NoSuchElementException;
+
+    const-string v0, "Can\'t fetch any language from the any language set."
+
+    invoke-direct {p0, v0}, Ljava/util/NoSuchElementException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public isEmpty()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public isSingleton()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public merge(Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;)Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;
+    .locals 0
+
+    return-object p1
+.end method
+
+.method public restrictTo(Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;)Lorg/apache/commons/codec/language/bm/Languages$LanguageSet;
+    .locals 0
+
+    return-object p1
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "ANY_LANGUAGE"
+
+    return-object p0
+.end method

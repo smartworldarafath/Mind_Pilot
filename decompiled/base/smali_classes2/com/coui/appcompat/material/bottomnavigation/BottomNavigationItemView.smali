@@ -1,0 +1,47 @@
+.class public Lcom/coui/appcompat/material/bottomnavigation/BottomNavigationItemView;
+.super Lcom/coui/appcompat/material/navigation/NavigationBarItemView;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation build Landroidx/annotation/RestrictTo;
+    value = {
+        .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP:Landroidx/annotation/RestrictTo$Scope;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0, p1}, Lcom/coui/appcompat/material/navigation/NavigationBarItemView;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getItemDefaultMarginResId()I
+    .locals 0
+    .annotation build Landroidx/annotation/DimenRes;
+    .end annotation
+
+    sget p0, Lcom/google/android/material/R$dimen;->design_bottom_navigation_margin:I
+
+    return p0
+.end method
+
+.method public getItemLayoutResId()I
+    .locals 0
+    .annotation build Landroidx/annotation/LayoutRes;
+    .end annotation
+
+    sget p0, Lcom/google/android/material/R$layout;->design_bottom_navigation_item:I
+
+    return p0
+.end method

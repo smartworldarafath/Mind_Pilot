@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.chip.COUIChipTabLayout android:id="@id/filepicker_multi_filter_tabs" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_8dp" />
+    <FrameLayout android:id="@id/filepicker_multi_content_host" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/filepicker_multi_list" android:paddingBottom="@dimen/agent_filepicker_floating_gradient_height" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include layout="@layout/agent_filepicker_content_empty" />
+    </FrameLayout>
+</LinearLayout>

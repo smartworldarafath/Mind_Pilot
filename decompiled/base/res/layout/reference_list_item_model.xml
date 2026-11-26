@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="@dimen/_4dp" android:paddingBottom="@dimen/_4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_16dp" android:paddingEnd="@dimen/_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/model_holder_container" android:paddingTop="@dimen/_4dp" android:paddingBottom="@dimen/_4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/model_avatar" android:layout_width="@dimen/_20dp" android:layout_height="@dimen/_20dp" android:contentDescription="Model avatar" android:layout_marginEnd="@dimen/_4dp" />
+        <TextView android:textSize="12.0sp" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:id="@id/model_name_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif-medium" android:textFontWeight="500" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/coui_list_divider_height" android:forceDarkAllowed="false" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

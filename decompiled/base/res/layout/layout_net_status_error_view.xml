@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.emptyview.COUIEmptyStateView android:gravity="center_horizontal" android:id="@id/coui_empty_state_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/error_loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/error_loading_progress_anim" android:layout_width="@dimen/web_sdk_26_dp" android:layout_height="@dimen/web_sdk_26_dp" android:forceDarkAllowed="false" app:lottie_loop="true" />
+        <TextView android:textSize="@dimen/web_sdk_14_sp" android:textColor="@color/web_sdk_empty_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/error_loading_tip" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/web_sdk_12_dp" android:text="@string/default_loading_title" />
+    </LinearLayout>
+</RelativeLayout>

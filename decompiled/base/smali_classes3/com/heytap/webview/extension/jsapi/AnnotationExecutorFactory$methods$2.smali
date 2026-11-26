@@ -1,0 +1,129 @@
+.class final Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory$methods$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+# interfaces
+.implements Lcx0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;-><init>(Ljava/lang/Object;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lcx0;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0010\n\u0000\n\u0002\u0010%\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u0001H\n\u00a2\u0006\u0002\u0008\u0004"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "",
+        "Ljava/lang/reflect/Method;",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;
+
+
+# direct methods
+.method public constructor <init>(Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory$methods$2;->this$0:Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 0
+
+    .line 38
+    invoke-virtual {p0}, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory$methods$2;->invoke()Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invoke()Ljava/util/Map;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/reflect/Method;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-static {}, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;->access$getANNOTATION_CLASSES$cp()Ljava/util/Map;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory$methods$2;->this$0:Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;
+
+    invoke-static {v1}, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;->access$getHostObject$p(Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map;
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory$methods$2;->this$0:Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;
+
+    invoke-static {p0}, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;->access$getHostObject$p(Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;->access$parseAnnotation(Lcom/heytap/webview/extension/jsapi/AnnotationExecutorFactory;Ljava/lang/Class;)Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    return-object v0
+.end method

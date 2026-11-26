@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="agent_builtin_preset_actions">
+        <item>Find the photos from my beach trip last year and organize them into Landscapes, Portraits, Group Photos, Food, and Accommodations, so I can post them on social media or make an album.</item>
+        <item>Organize my recent reimbursement documents, including invoices, itineraries, hotel bookings, and payment screenshots, and sort them by month and expense category.</item>
+        <item>"I'm planning a 5-day trip to Japan's Kansai region, covering Osaka food, Kyoto temples, Nara deer, and shopping. Put together a simple travel guide for me."</item>
+        <item>Turn my uploaded travel photos into a collage suitable for social media. Help me pick the photos and design the layout and caption.</item>
+        <item>"I'm setting up a pour-over coffee stand this weekend, featuring iced lattes and osmanthus Americanos. Help me design a promotional poster."</item>
+        <item>"I'm thinking about switching from a gas car to an EV, with a budget of around ¥200,000, mainly for city commuting. Help me analyze whether now is a good time to buy."</item>
+    </string-array>
+    <string-array name="agent_builtin_preset_displays">
+        <item>Find the photos from my beach trip last year</item>
+        <item>Organize my recent reimbursement documents</item>
+        <item>Turn my travel ideas into a guide</item>
+        <item>Create a travel photo collage from these photos</item>
+        <item>Design a promotional poster for my coffee stand</item>
+        <item>Help me research whether I should buy an EV</item>
+    </string-array>
+    <string-array name="agent_product_region_kms">
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZJy7HTMsNDsiyUpJc0EAczQvfAnjJ8yj6oPuZqg6536gp9X5PBz7Ggvv34LZvL9/9QL5DuD517Y8t2b3RlVUCQ==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEqDUw0vAnc2rSBIqdtWqfQQe+RIJJlOx0b/5UY5ouv11+CJdJDY72vLdkJLOAl6/oAoCVErUfWkBGJaE7WhwgMg==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmUGz2XnkdWwU0PQTIF6W9JGov7Hyb9oKTB6SUJpgFS+fH6n1PFFJxcOs6zt8lf2IseqQcshQf8drEeuNae1Cjw==</item>
+        <item></item>
+    </string-array>
+    <string-array name="asr_locale_list">
+        <item>export_en:English:en</item>
+        <item>export_hi:हिंदी:hi</item>
+        <item>export_in:Bahasa Indonesia:id</item>
+        <item>export_th:ภาษาไทย:th</item>
+        <item>export_es:Español:es</item>
+        <item>export_ar:العربية:ar</item>
+        <item>export_ru:Русский:ru</item>
+        <item>export_fi:Suomi:fi</item>
+        <item>export_ko:한국어:ko</item>
+        <item>export_ja:日本語:ja</item>
+        <item>export_zh:简体中文:zh</item>
+        <item>export_zh_hk:繁體中文:zh-TW</item>
+        <item>export_bg:Български:bg</item>
+        <item>export_da:Dansk:da</item>
+        <item>export_de:Deutsch:de</item>
+        <item>export_fr:Français:fr</item>
+        <item>export_nl:Nederlands:nl</item>
+        <item>export_cs:Čeština:cs</item>
+        <item>export_lv:Latviešu:lv</item>
+        <item>export_ro:Română:ro</item>
+        <item>export_pt:Português:pt</item>
+        <item>export_nb:Norsk:nb</item>
+        <item>export_sv:Svenska:sv</item>
+        <item>export_tr:Türkçe:tr</item>
+        <item>export_el:Ελληνικά:el</item>
+        <item>export_hu:magyar:hu</item>
+        <item>export_it:Italiano:it</item>
+        <item>export_vi:Tiếng Việt:vi</item>
+        <item>export_pl:polski:pl</item>
+        <item>export_ms:Bahasa Melayu:ms</item>
+        <item>export_tl:Filipino:fil</item>
+    </string-array>
+    <array name="coui_theme_arrays_default_patch">
+        <item>@style/COUIOverlay.Theme.Green.Default</item>
+        <item>@style/COUIOverlay.Theme.Red.Default</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Default</item>
+        <item>@style/COUIOverlay.Theme.Blue.Default</item>
+        <item>@style/COUIOverlay.Theme.Orange.Default</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Default</item>
+    </array>
+    <array name="coui_theme_arrays_default_patch_r">
+        <item>@style/COUIOverlay.Theme.Default.Patch.R</item>
+        <item>@style/COUIOverlay.Theme.Red.Default</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Default</item>
+        <item>@style/COUIOverlay.Theme.Blue.Default</item>
+        <item>@style/COUIOverlay.Theme.Orange.Default</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Default</item>
+    </array>
+    <array name="coui_theme_arrays_fifth">
+        <item>@style/COUIOverlay.Theme.Green.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Red.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Blue.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Orange.Fifth</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Fifth</item>
+    </array>
+    <array name="coui_theme_arrays_first">
+        <item>@style/COUIOverlay.Theme.Green.First</item>
+        <item>@style/COUIOverlay.Theme.Red.First</item>
+        <item>@style/COUIOverlay.Theme.Yellow.First</item>
+        <item>@style/COUIOverlay.Theme.Blue.First</item>
+        <item>@style/COUIOverlay.Theme.Orange.First</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.First</item>
+    </array>
+    <array name="coui_theme_arrays_fourth">
+        <item>@style/COUIOverlay.Theme.Green.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Red.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Blue.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Orange.Fourth</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Fourth</item>
+    </array>
+    <array name="coui_theme_arrays_ids">
+        <item>@array/coui_theme_arrays_first</item>
+        <item>@array/coui_theme_arrays_second</item>
+        <item>@array/coui_theme_arrays_third</item>
+        <item>@array/coui_theme_arrays_fourth</item>
+        <item>@array/coui_theme_arrays_fifth</item>
+    </array>
+    <array name="coui_theme_arrays_second">
+        <item>@style/COUIOverlay.Theme.Green.Second</item>
+        <item>@style/COUIOverlay.Theme.Red.Second</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Second</item>
+        <item>@style/COUIOverlay.Theme.Blue.Second</item>
+        <item>@style/COUIOverlay.Theme.Orange.Second</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Second</item>
+    </array>
+    <array name="coui_theme_arrays_single">
+        <item>@style/COUIOverlay.Theme.Single.First</item>
+        <item>@style/COUIOverlay.Theme.Single.Second</item>
+        <item>@style/COUIOverlay.Theme.Single.Third</item>
+        <item>@style/COUIOverlay.Theme.Single.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Single.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Single.Sixth</item>
+        <item>@style/COUIOverlay.Theme.Single.Seventh</item>
+        <item>@style/COUIOverlay.Theme.Single.Eighth</item>
+        <item>@style/COUIOverlay.Theme.Single.Ninth</item>
+        <item>@style/COUIOverlay.Theme.Single.Tenth</item>
+    </array>
+    <array name="coui_theme_arrays_third">
+        <item>@style/COUIOverlay.Theme.Green.Third</item>
+        <item>@style/COUIOverlay.Theme.Red.Third</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Third</item>
+        <item>@style/COUIOverlay.Theme.Blue.Third</item>
+        <item>@style/COUIOverlay.Theme.Orange.Third</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Third</item>
+    </array>
+    <string-array name="export_asr_server_support_languages">
+        <item>en-US</item>
+        <item>en-GB</item>
+        <item>en-AU</item>
+        <item>en-NZ</item>
+        <item>en-IN</item>
+        <item>en-ZA</item>
+        <item>hi-IN</item>
+        <item>id-ID</item>
+        <item>th-TH</item>
+        <item>es-ES</item>
+        <item>es-MX</item>
+        <item>ar-AE</item>
+        <item>ru-RU</item>
+        <item>fi-FI</item>
+        <item>ko-KR</item>
+        <item>ja-JP</item>
+        <item>zh-CN</item>
+        <item>zh-TW</item>
+        <item>bg-BG</item>
+        <item>da-DK</item>
+        <item>de-DE</item>
+        <item>fr-FR</item>
+        <item>nl-NL</item>
+        <item>cs-CZ</item>
+        <item>lv-LV</item>
+        <item>ro-RO</item>
+        <item>pt-PT</item>
+        <item>pt-BR</item>
+        <item>nb-NO</item>
+        <item>sv-SE</item>
+        <item>tr-TR</item>
+        <item>el-GR</item>
+        <item>hu-HU</item>
+        <item>it-IT</item>
+        <item>vi-VN</item>
+        <item>pl-PL</item>
+        <item>ms-MY</item>
+        <item>fil-PH</item>
+    </string-array>
+    <string-array name="gray_domain_kms">
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgjYRKrCGJbGIQ/ZbJB7Ju4nIw6Yzzkaok5VHs2LZQ0iULa9kUyopCGD/vbRX5FvwZM8Kc4pr9paYugeeSa+k8A==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE9BULK0008OZ4ZQPSIEj2RKO+LTHXFiCge66tNJe4JVYObvmB6DhIMA04VezSuD9PtHDbgTG9T7DenfXk8VJx9A==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvZP18vWTpxw9aCW7C2PgwoqLavujNMbDFZ5OKKe2/Nkc0YBUCdxl7V5Djor2ATFj8TolN3Ajy0NYoR0RK/T/zQ==</item>
+        <item></item>
+    </string-array>
+    <string-array name="product_domain_kms">
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgjYRKrCGJbGIQ/ZbJB7Ju4nIw6Yzzkaok5VHs2LZQ0iULa9kUyopCGD/vbRX5FvwZM8Kc4pr9paYugeeSa+k8A==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE9BULK0008OZ4ZQPSIEj2RKO+LTHXFiCge66tNJe4JVYObvmB6DhIMA04VezSuD9PtHDbgTG9T7DenfXk8VJx9A==</item>
+        <item>MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvZP18vWTpxw9aCW7C2PgwoqLavujNMbDFZ5OKKe2/Nkc0YBUCdxl7V5Djor2ATFj8TolN3Ajy0NYoR0RK/T/zQ==</item>
+        <item></item>
+    </string-array>
+    <string-array name="settings_ai_host_env_name_array">
+        <item>Release</item>
+        <item>Pre-release</item>
+        <item>Test</item>
+    </string-array>
+    <string-array name="subscription_card_provider_array">
+        <item>subscription_card_2x2</item>
+        <item>subscription_card_4x2</item>
+    </string-array>
+    <string-array name="support_setting_data">
+        <item>com.heytap.quicksearchbox</item>
+        <item>com.oppo.quicksearchbox</item>
+        <item>com.heytap.speechassist</item>
+        <item>com.android.settings</item>
+    </string-array>
+</resources>

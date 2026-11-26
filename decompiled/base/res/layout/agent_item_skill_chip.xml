@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_agent_skill_chip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="@dimen/agent_skill_chip_height" android:paddingStart="@dimen/agent_skill_chip_padding_start" android:paddingEnd="@dimen/agent_skill_chip_padding_end" android:layout_marginEnd="@dimen/agent_skill_chip_spacing"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/skill_chip_icon" android:layout_width="@dimen/agent_skill_chip_icon_size" android:layout_height="@dimen/agent_skill_chip_icon_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/agent_skill_chip_icon_text_gap" />
+    <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/agent_skill_chip_text_size" android:textColor="@color/agent_skill_chip_label" android:ellipsize="end" android:id="@id/skill_chip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_16sp" />
+</LinearLayout>

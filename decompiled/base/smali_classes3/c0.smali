@@ -1,0 +1,177 @@
+.class public final Lc0;
+.super Ls;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# virtual methods
+.method public final intercept(Lokhttp3/Interceptor$Chain;)Lokhttp3/Response;
+    .locals 5
+
+    const-string v0, "replace "
+
+    invoke-interface {p1}, Lokhttp3/Interceptor$Chain;->request()Lokhttp3/Request;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ls;->isIgnoreIntercept(Lokhttp3/Request;)Z
+
+    move-result p0
+
+    const-string v2, "AcIntercept._AcDynamicHostInterceptor"
+
+    if-eqz p0, :cond_0
+
+    const-string p0, "ignore intercept!"
+
+    invoke-static {v2, p0}, Ln4;->dx(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {p1, v1}, Lokhttp3/Interceptor$Chain;->proceed(Lokhttp3/Request;)Lokhttp3/Response;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const-string p0, "X-Dynamic-Host"
+
+    invoke-virtual {v1, p0}, Lokhttp3/Request;->header(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_2
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    :try_start_0
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, " to new host: "
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Ln4;->dx(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Lokhttp3/Request;->newBuilder()Lokhttp3/Request$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Lokhttp3/Request$Builder;->removeHeader(Ljava/lang/String;)Lokhttp3/Request$Builder;
+
+    move-result-object p0
+
+    invoke-virtual {v1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object v0
+
+    invoke-static {v3}, Lokhttp3/HttpUrl;->parse(Ljava/lang/String;)Lokhttp3/HttpUrl;
+
+    move-result-object v3
+
+    invoke-virtual {v0}, Lokhttp3/HttpUrl;->newBuilder()Lokhttp3/HttpUrl$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v3}, Lokhttp3/HttpUrl;->scheme()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Lokhttp3/HttpUrl$Builder;->scheme(Ljava/lang/String;)Lokhttp3/HttpUrl$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v3}, Lokhttp3/HttpUrl;->host()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Lokhttp3/HttpUrl$Builder;->host(Ljava/lang/String;)Lokhttp3/HttpUrl$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v3}, Lokhttp3/HttpUrl;->port()I
+
+    move-result v3
+
+    invoke-virtual {v0, v3}, Lokhttp3/HttpUrl$Builder;->port(I)Lokhttp3/HttpUrl$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lokhttp3/HttpUrl$Builder;->build()Lokhttp3/HttpUrl;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lokhttp3/Request$Builder;->url(Lokhttp3/HttpUrl;)Lokhttp3/Request$Builder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lokhttp3/Request$Builder;->build()Lokhttp3/Request;
+
+    move-result-object p0
+
+    invoke-interface {p1, p0}, Lokhttp3/Interceptor$Chain;->proceed(Lokhttp3/Request;)Lokhttp3/Response;
+
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object p0
+
+    :catchall_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v3, "intercept exception "
+
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Ln4;->bb(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {p1, v1}, Lokhttp3/Interceptor$Chain;->proceed(Lokhttp3/Request;)Lokhttp3/Response;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_2
+    :goto_0
+    const-string p0, "no dynamic host, ignore intercept!"
+
+    invoke-static {v2, p0}, Ln4;->dx(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {p1, v1}, Lokhttp3/Interceptor$Chain;->proceed(Lokhttp3/Request;)Lokhttp3/Response;
+
+    move-result-object p0
+
+    return-object p0
+.end method

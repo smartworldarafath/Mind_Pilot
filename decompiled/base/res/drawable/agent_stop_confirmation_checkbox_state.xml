@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" android:drawable="@drawable/agent_stop_confirmation_checkbox_checked" coui:coui_state_allSelect="true" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="false" android:drawable="@drawable/coui_btn_check_on_disabled" coui:coui_state_allSelect="true" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="true" android:drawable="@drawable/coui_btn_check_off_normal" coui:coui_state_allSelect="false" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="false" android:drawable="@drawable/coui_btn_check_off_disabled" coui:coui_state_allSelect="false" coui:coui_state_partSelect="false" />
+</selector>

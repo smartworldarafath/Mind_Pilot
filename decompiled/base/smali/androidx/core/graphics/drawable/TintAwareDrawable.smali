@@ -1,0 +1,26 @@
+.class public interface abstract Landroidx/core/graphics/drawable/TintAwareDrawable;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation build Landroidx/annotation/RestrictTo;
+    value = {
+        .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP_PREFIX:Landroidx/annotation/RestrictTo$Scope;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract setTint(I)V
+    .param p1    # I
+        .annotation build Landroidx/annotation/ColorInt;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract setTintList(Landroid/content/res/ColorStateList;)V
+.end method
+
+.method public abstract setTintMode(Landroid/graphics/PorterDuff$Mode;)V
+.end method

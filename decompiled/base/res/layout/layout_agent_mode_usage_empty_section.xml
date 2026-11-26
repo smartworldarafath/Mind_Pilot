@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?couiColorBackgroundWithCard" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.emptyview.COUIEmptyStateView android:layout_gravity="center|top" android:id="@id/agent_mode_usage_empty_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="180.0dp" app:anim_autoPlay="false" app:emptyViewSizeType="medium" />
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/img_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="@dimen/coui_preference_icon_margin_right">
+        <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="center" android:id="@android:id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" coui:couiType="round" />
+    </FrameLayout>
+    <RelativeLayout android:layout_gravity="center_vertical" android:paddingTop="@dimen/_10dp" android:paddingBottom="@dimen/_10dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PreferenceContent">
+        <TextView android:textSize="@dimen/_16sp" android:id="@android:id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_22dp" android:textFontWeight="500" style="@style/COUIPreferenceTitleStyle" />
+        <TextView android:textSize="@dimen/_13sp" android:id="@android:id/summary" android:paddingTop="@dimen/_3dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_below="@android:id/title" android:fontFamily="OPPO Sans 4.0" android:layout_alignStart="@android:id/title" android:lineHeight="@dimen/_18dp" android:textFontWeight="400" style="@style/COUIPreferenceSummaryStyle" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@android:id/widget_frame" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

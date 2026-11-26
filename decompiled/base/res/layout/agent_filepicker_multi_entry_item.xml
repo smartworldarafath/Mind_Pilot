@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/agent_filepicker_list_item_min_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/entry_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/agent_filepicker_list_item_min_height" android:layout_alignParentTop="true" android:paddingHorizontal="@dimen/_16dp" android:paddingVertical="@dimen/_8dp">
+        <ImageView android:id="@id/entry_icon" android:layout_width="@dimen/agent_filepicker_list_icon_size" android:layout_height="@dimen/agent_filepicker_list_icon_size" android:scaleType="centerInside" android:contentDescription="@null" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/agent_filepicker_list_text_margin_start">
+            <TextView android:textSize="@dimen/agent_filepicker_list_title_text_size" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="start" android:id="@id/entry_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/agent_filepicker_list_title_line_height" android:maxLines="2" android:includeFontPadding="false" android:fontFamily="sans-serif-medium" android:textAlignment="viewStart" android:lineHeight="@dimen/agent_filepicker_list_title_line_height" android:textFontWeight="500" />
+            <TextView android:textSize="12.0sp" android:textColor="?couiColorLabelSecondary" android:ellipsize="end" android:gravity="start" android:id="@id/entry_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_filepicker_list_meta_margin_top" android:maxLines="1" android:textAlignment="viewStart" />
+        </LinearLayout>
+        <com.coui.appcompat.checkbox.COUICheckBox android:id="@id/entry_checkbox" android:focusable="false" android:clickable="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:id="@id/entry_divider" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/agent_filepicker_list_divider_height" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/agent_filepicker_list_divider_inset_start" android:layout_marginEnd="@dimen/agent_filepicker_list_divider_inset_end" />
+</RelativeLayout>

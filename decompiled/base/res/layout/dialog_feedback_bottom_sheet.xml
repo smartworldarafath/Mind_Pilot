@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/feedback_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" app:menu="@menu/menu_close_only" app:supportTitle="@string/app_name" app:supportTitleTextAppearance="@style/FeedbackDialogTitleStyle" app:titleCenter="true" />
+    <com.coui.appcompat.scrollview.COUINestedScrollView android:id="@id/feedback_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/FeedbackSectionTitleStyle" android:textColor="@color/feedback_section_title_color" android:id="@id/tv_section_experience" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="32.0dp" />
+            <com.coui.appcompat.chip.COUIChipGroup android:id="@id/chip_group_experience_issues" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="24.0dp" />
+            <TextView android:textAppearance="@style/FeedbackSectionTitleStyle" android:textColor="@color/feedback_section_title_color" android:id="@id/tv_section_safety" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="32.0dp" />
+            <com.coui.appcompat.chip.COUIChipGroup android:id="@id/chip_group_safety_issues" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="24.0dp" />
+            <TextView android:textAppearance="@style/FeedbackSectionTitleStyle" android:textColor="@color/feedback_section_title_color" android:id="@id/tv_section_other" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="8.0dp" android:layout_marginHorizontal="32.0dp" />
+            <com.coui.appcompat.edittext.COUICardMultiInputView android:textSize="16.0sp" android:textColorHint="@color/coui_color_label_secondary" android:id="@id/et_feedback" android:layout_width="match_parent" android:layout_height="152.0dp" android:fontFamily="OPPO Sans 4.0" android:lineHeight="22.0sp" app:couiEnableInputCount="true" app:couiInputMaxCount="300" />
+        </LinearLayout>
+    </com.coui.appcompat.scrollview.COUINestedScrollView>
+    <FrameLayout android:paddingTop="24.0dp" android:paddingBottom="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coui.appcompat.button.COUIButton android:textColor="@color/feedback_submit_text_color" android:id="@id/btn_submit" android:layout_width="match_parent" android:layout_height="wrap_content" app:buttonType="unknown" app:disabledColor="@color/feedback_submit_bg_disabled" app:drawableColor="@color/feedback_submit_bg_enabled" style="@style/Widget.COUI.Button.Large.ButtonNew" />
+    </FrameLayout>
+</LinearLayout>

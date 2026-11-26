@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.preference.COUICustomListSelectedLinearLayout android:gravity="center_vertical" android:paddingTop="@dimen/_16dp" android:paddingBottom="@dimen/_14dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_32dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/coui_color_label_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agent_credits_label" android:fontFamily="OPPO Sans 4.0" android:lineHeight="22.0sp" android:textFontWeight="600" />
+    <ImageButton android:id="@id/total_credit_info" android:background="?selectableItemBackgroundBorderless" android:layout_width="@dimen/_20dp" android:layout_height="@dimen/_20dp" android:src="@drawable/ic_agent_usage_info" android:scaleType="centerInside" android:contentDescription="@string/agent_mode_usage_bonus_quota_info_title" android:layout_marginStart="@dimen/_8dp" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/coui_color_label_primary" android:id="@id/total_credit_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:fontFamily="OPPO Sans 4.0" android:textAlignment="textEnd" android:lineHeight="18.0sp" />
+</com.coui.appcompat.preference.COUICustomListSelectedLinearLayout>

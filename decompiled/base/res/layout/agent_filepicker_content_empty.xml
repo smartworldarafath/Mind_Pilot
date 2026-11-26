@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/filepicker_content_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/filepicker_content_empty_guide" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/filepicker_content_empty_guide">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_16dp">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/filepicker_content_empty_anim" android:layout_width="@dimen/agent_filepicker_search_empty_img_width" android:layout_height="@dimen/agent_filepicker_search_empty_img_height" android:forceDarkAllowed="false" app:lottie_autoPlay="false" app:lottie_loop="false" />
+            <TextView android:textAppearance="?couiTextHeadlineXS" android:textColor="?couiColorLabelPrimary" android:gravity="center" android:id="@id/filepicker_content_empty_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/filepicker_content_empty_guide" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.45" />
+</androidx.constraintlayout.widget.ConstraintLayout>

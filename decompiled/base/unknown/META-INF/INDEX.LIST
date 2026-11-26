@@ -1,0 +1,20 @@
+JarIndex-Version: 1.0
+
+hutool-http-5.8.35.jar
+META-INF
+META-INF/maven
+META-INF/maven/cn.hutool
+META-INF/maven/cn.hutool/hutool-http
+cn
+cn/hutool
+cn/hutool/http
+cn/hutool/http/body
+cn/hutool/http/cookie
+cn/hutool/http/server
+cn/hutool/http/server/action
+cn/hutool/http/server/filter
+cn/hutool/http/server/handler
+cn/hutool/http/ssl
+cn/hutool/http/useragent
+cn/hutool/http/webservice
+

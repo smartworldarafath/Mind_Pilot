@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:tag="layout/item_source_online_0" android:background="@drawable/bg_sources_online" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_8dp" android:paddingVertical="@dimen/_6dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/source_online_image_view" android:layout_width="@dimen/_13dp" android:layout_height="@dimen/_13dp" android:contentDescription="@null" android:layout_marginEnd="@dimen/_4dp" />
+    <TextView android:textSize="@dimen/_12sp" android:textColor="@color/coui_color_label_secondary" android:ellipsize="end" android:id="@id/source_online_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_1dp" android:maxWidth="222.0dp" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_16dp" android:textFontWeight="400" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?couiColorBackgroundWithCard" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.progressbar.COUICompProgressIndicator android:layout_gravity="center|top" android:id="@id/agent_mode_usage_loading_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="284.0dp" app:couiLoadingType="large_animation_with_text_vertical" app:loadingTips="@string/agent_mode_usage_loading" />
+</FrameLayout>

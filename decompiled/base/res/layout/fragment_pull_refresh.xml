@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/pull_refresh_container" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.aiassistant.common.pullrefresh.BounceLayout android:id="@id/bounce_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/empty_section_binding" android:visibility="gone" layout="@layout/layout_agent_mode_usage_empty_section" />
+    </com.oplus.aiassistant.common.pullrefresh.BounceLayout>
+    <FrameLayout android:id="@id/pull_refresh_header_root" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:id="@id/loading_section_binding" android:visibility="gone" layout="@layout/layout_agent_mode_usage_loading_section" />
+</FrameLayout>

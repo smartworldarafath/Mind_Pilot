@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.view.COUILinearLayout android:orientation="horizontal" android:id="@id/easy_alert_dialog_layout" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="@dimen/_44dp" android:minWidth="@dimen/_94dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.view.COUILinearLayout android:gravity="center" android:id="@id/ll_pop_copy" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/_44dp" android:minWidth="@dimen/_58dp" android:layout_weight="1.0" android:paddingStart="@dimen/_18dp" android:paddingEnd="@dimen/_18dp">
+        <ImageView android:layout_width="@dimen/_20dp" android:layout_height="@dimen/_20dp" android:src="@drawable/ic_item_copy_drawable" app:tint="?couiColorLabelPrimary" />
+        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/select_item_copy" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:textFontWeight="500" />
+    </com.coui.appcompat.view.COUILinearLayout>
+    <com.coui.appcompat.view.COUILinearLayout android:gravity="center" android:id="@id/ll_pop_quote" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/_44dp" android:minWidth="@dimen/_58dp" android:layout_weight="1.0" android:paddingStart="@dimen/_18dp" android:paddingEnd="@dimen/_18dp">
+        <ImageView android:layout_width="@dimen/_20dp" android:layout_height="@dimen/_20dp" android:src="@drawable/ic_item_quote_drawable" app:tint="?couiColorLabelPrimary" />
+        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/select_item_quote" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_4dp" android:textFontWeight="500" />
+    </com.coui.appcompat.view.COUILinearLayout>
+</com.coui.appcompat.view.COUILinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.scrollview.COUINestedScrollView android:id="@id/recommendation_root" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/recommendation_content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/ops_cards_top_gap" android:layout_width="match_parent" android:layout_height="@dimen/agent_ops_cards_min_top_gap" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ops_cards_entrance_host" android:paddingTop="@dimen/agent_ops_card_entrance_blur_padding_top" android:paddingBottom="@dimen/agent_ops_card_entrance_blur_padding_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.coui.appcompat.viewpager.COUIViewPager2 android:id="@id/vp_ops_cards" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/agent_ops_card_page_height" android:overScrollMode="never" />
+            <com.coui.appcompat.indicator.COUIPageIndicator android:id="@id/ops_page_indicator" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.coui.appcompat.scrollview.COUINestedScrollView>

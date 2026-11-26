@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="?couiColorBackgroundWithCard" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.searchview.COUISearchBar android:id="@id/chat_search_history_bar" android:layout_width="match_parent" android:layout_height="@dimen/coui_search_view_height" android:paddingStart="@dimen/coui_search_view_padding_start_in_toolbar" android:paddingEnd="@dimen/coui_search_view_padding_end_in_toolbar" app:functionalButtonText="@string/coui_search_view_cancel" app:searchHint="@string/search" />
+    <androidx.recyclerview.widget.COUIRecyclerView android:orientation="horizontal" android:id="@id/chat_search_model_recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8dp" android:layout_marginBottom="@dimen/_12dp" android:layout_marginHorizontal="@dimen/_16dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/chat_search_result_recycler_view" android:paddingTop="@dimen/_12dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include android:id="@id/chat_search_history_binding" layout="@layout/layout_search_history" />
+        <com.coui.appcompat.progressbar.COUICompProgressIndicator android:layout_gravity="center_horizontal" android:id="@id/chat_search_loading_indicator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:couiLoadingType="large_animation_with_text_vertical" app:loadingTips="@string/loading" />
+        <com.coui.appcompat.emptyview.COUIEmptyStateView android:layout_gravity="top" android:id="@id/chat_search_result_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:emptyViewSizeType="large" />
+    </FrameLayout>
+</LinearLayout>

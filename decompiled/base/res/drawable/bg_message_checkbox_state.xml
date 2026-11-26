@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" android:id="@id/message_checkbox_part" android:drawable="@drawable/ic_message_checkbox_on" coui:coui_state_allSelect="false" coui:coui_state_partSelect="true" />
+    <item android:state_enabled="false" android:id="@id/message_checkbox_part_disabled" android:drawable="@drawable/ic_message_checkbox_on" coui:coui_state_allSelect="false" coui:coui_state_partSelect="true" />
+    <item android:state_enabled="true" android:id="@id/message_checkbox_selected" android:drawable="@drawable/ic_message_checkbox_on" coui:coui_state_allSelect="true" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="false" android:id="@id/message_checkbox_selected_disabled" android:drawable="@drawable/ic_message_checkbox_on" coui:coui_state_allSelect="true" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="true" android:id="@id/message_checkbox_unselected" android:drawable="@drawable/ic_message_checkbox_off" coui:coui_state_allSelect="false" coui:coui_state_partSelect="false" />
+    <item android:state_enabled="false" android:drawable="@drawable/ic_message_checkbox_off" coui:coui_state_allSelect="false" coui:coui_state_partSelect="false" />
+    <transition android:drawable="@drawable/ic_message_checkbox_unselected_to_selected" android:toId="@id/message_checkbox_selected" android:fromId="@id/message_checkbox_unselected" />
+    <transition android:drawable="@drawable/ic_message_checkbox_selected_to_unselected" android:toId="@id/message_checkbox_unselected" android:fromId="@id/message_checkbox_selected" />
+</animated-selector>

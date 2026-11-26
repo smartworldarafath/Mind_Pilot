@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="180" android:exitFadeDuration="360"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <inset android:insetLeft="@dimen/side_bar_list_item_bg_inset_horizontal" android:insetRight="@dimen/side_bar_list_item_bg_inset_horizontal">
+            <shape android:shape="rectangle">
+                <corners android:radius="@dimen/side_bar_list_item_bg_radius" />
+                <solid android:color="@color/coui_color_container4" />
+            </shape>
+        </inset>
+    </item>
+    <item android:state_pressed="true">
+        <inset android:insetLeft="@dimen/side_bar_list_item_bg_inset_horizontal" android:insetRight="@dimen/side_bar_list_item_bg_inset_horizontal">
+            <shape android:shape="rectangle">
+                <corners android:radius="@dimen/side_bar_list_item_bg_radius" />
+                <solid android:color="@color/coui_color_container4" />
+            </shape>
+        </inset>
+    </item>
+    <item>
+        <color android:color="@color/coui_transparence" />
+    </item>
+</selector>

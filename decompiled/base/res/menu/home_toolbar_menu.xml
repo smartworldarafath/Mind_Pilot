@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_menu_new_chat" android:id="@id/btnNewChat" android:title="@string/start_new_chat" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_menu_mind_space" android:id="@id/btnMindSpace" android:title="@string/mind_space" app:showAsAction="always" />
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" />
+    <com.coui.appcompat.toolbar.AppBarBlurOverlayView android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_behavior="com.coui.appcompat.toolbar.AppBarBlurOverlayBehavior" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appbar_layout" android:background="?couiColorBackgroundWithCard" android:paddingTop="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:hasDivider="false">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" app:supportTitle="@string/export_voice_input_language" style="@style/COUICollapsedToolbarStyle" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+    <FrameLayout android:id="@id/mask_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="noHideDescendants">
+        <View android:id="@id/background_mask" style="@style/BackgroundMaskStyle" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/file_card_root" android:background="@drawable/bg_agent_folder_card" android:paddingTop="@dimen/agent_file_card_padding_top" android:paddingBottom="@dimen/agent_file_card_padding_bottom_single" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/agent_file_card_width" android:layout_height="@dimen/agent_file_card_height" android:paddingStart="@dimen/agent_file_card_padding_horizontal" android:paddingEnd="@dimen/agent_file_card_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:id="@id/file_card_main" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/file_card_icon_slot" android:layout_width="@dimen/agent_file_card_icon_size" android:layout_height="@dimen/agent_file_card_icon_size">
+            <ImageView android:id="@id/file_card_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+            <include layout="@layout/agent_view_deliverable_download_overlay" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:importantForAccessibility="noHideDescendants" android:layout_marginStart="@dimen/agent_file_card_icon_text_gap">
+            <TextView android:textSize="@dimen/_16sp" android:textColor="?couiColorLabelPrimary" android:ellipsize="middle" android:gravity="center_vertical" android:id="@id/file_card_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_file_card_name_margin_top" android:minHeight="@dimen/_22sp" android:maxLines="1" android:includeFontPadding="false" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_22sp" android:textFontWeight="500" />
+            <TextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelSecondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/file_card_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_file_card_detail_margin_top" android:layout_marginBottom="@dimen/agent_file_card_detail_margin_bottom" android:minHeight="@dimen/_20sp" android:maxLines="1" android:includeFontPadding="false" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_20sp" android:textFontWeight="400" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/file_card_view_all_section" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center_horizontal" android:background="?couiColorContainer4" android:layout_width="@dimen/agent_file_card_divider_width" android:layout_height="@dimen/agent_file_card_divider_height" />
+        <TextView android:textSize="@dimen/_12sp" android:textColor="?couiColorLabelSecondary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/file_card_view_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_file_card_view_all_margin_top" android:includeFontPadding="false" android:fontFamily="OPlus Sans SC 3.5" android:paddingHorizontal="@dimen/_12dp" android:paddingVertical="@dimen/_4dp" android:lineHeight="@dimen/_16sp" android:textFontWeight="500" />
+    </LinearLayout>
+</LinearLayout>

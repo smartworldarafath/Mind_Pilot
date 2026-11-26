@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:gravity="center_vertical" android:id="@id/toolbar" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="52.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:title="" />
+    <ScrollView android:id="@id/scroll_view" android:background="#00000000" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="10.0dp" android:fillViewport="true" android:layout_marginHorizontal="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar">
+        <com.oplus.aiassistant.markdown.ui.CustomTouchEventTextView android:textSize="14.0sp" android:textColor="?couiColorPrimaryNeutral" android:gravity="start" android:id="@id/table_landscape_text" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-regular" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

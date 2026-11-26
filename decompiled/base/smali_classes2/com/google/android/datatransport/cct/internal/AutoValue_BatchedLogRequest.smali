@@ -1,0 +1,141 @@
+.class final Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;
+.super Lcom/google/android/datatransport/cct/internal/BatchedLogRequest;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# instance fields
+.field private final logRequests:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/google/android/datatransport/cct/internal/LogRequest;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/google/android/datatransport/cct/internal/LogRequest;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Lcom/google/android/datatransport/cct/internal/BatchedLogRequest;-><init>()V
+
+    if-eqz p1, :cond_0
+
+    iput-object p1, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;->logRequests:Ljava/util/List;
+
+    return-void
+
+    :cond_0
+    const-string p0, "Null logRequests"
+
+    invoke-static {p0}, Liu2;->ot(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    instance-of v0, p1, Lcom/google/android/datatransport/cct/internal/BatchedLogRequest;
+
+    if-eqz v0, :cond_1
+
+    check-cast p1, Lcom/google/android/datatransport/cct/internal/BatchedLogRequest;
+
+    iget-object p0, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;->logRequests:Ljava/util/List;
+
+    invoke-virtual {p1}, Lcom/google/android/datatransport/cct/internal/BatchedLogRequest;->getLogRequests()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Ljava/util/List;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public getLogRequests()Ljava/util/List;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation runtime Lcom/google/firebase/encoders/annotations/Encodable$Field;
+        name = "logRequest"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/google/android/datatransport/cct/internal/LogRequest;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;->logRequests:Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public hashCode()I
+    .locals 1
+
+    iget-object p0, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;->logRequests:Ljava/util/List;
+
+    invoke-interface {p0}, Ljava/util/List;->hashCode()I
+
+    move-result p0
+
+    const v0, 0xf4243
+
+    xor-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "BatchedLogRequest{logRequests="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_BatchedLogRequest;->logRequests:Ljava/util/List;
+
+    const-string/jumbo v1, "}"
+
+    invoke-static {v1, p0, v0}, Lbw2;->el(Ljava/lang/String;Ljava/util/List;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

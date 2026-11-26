@@ -1,0 +1,94 @@
+.class public Landroidx/core/hardware/fingerprint/FingerprintManagerCompat;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation build Landroidx/annotation/RestrictTo;
+    value = {
+        .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP_PREFIX:Landroidx/annotation/RestrictTo$Scope;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$AuthenticationCallback;,
+        Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$AuthenticationResult;,
+        Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$CryptoObject;
+    }
+.end annotation
+
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static from(Landroid/content/Context;)Landroidx/core/hardware/fingerprint/FingerprintManagerCompat;
+    .locals 0
+
+    new-instance p0, Landroidx/core/hardware/fingerprint/FingerprintManagerCompat;
+
+    invoke-direct {p0}, Landroidx/core/hardware/fingerprint/FingerprintManagerCompat;-><init>()V
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public authenticate(Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$CryptoObject;ILandroid/os/CancellationSignal;Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$AuthenticationCallback;Landroid/os/Handler;)V
+    .locals 0
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.USE_FINGERPRINT"
+    .end annotation
+
+    return-void
+.end method
+
+.method public authenticate(Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$CryptoObject;ILandroidx/core/os/CancellationSignal;Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$AuthenticationCallback;Landroid/os/Handler;)V
+    .locals 0
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.USE_FINGERPRINT"
+    .end annotation
+
+    .annotation build Landroidx/annotation/RestrictTo;
+        value = {
+            .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP_PREFIX:Landroidx/annotation/RestrictTo$Scope;
+        }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    return-void
+.end method
+
+.method public hasEnrolledFingerprints()Z
+    .locals 0
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.USE_FINGERPRINT"
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public isHardwareDetected()Z
+    .locals 0
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.USE_FINGERPRINT"
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return p0
+.end method

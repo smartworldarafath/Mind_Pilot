@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="caesura_sign">69070</string>
+    <string name="color_runtime_read_external_storage">122878</string>
+    <string name="color_runtime_read_phone_state">122877</string>
+    <string name="color_runtime_sslverify_cancel">14835_Cancel</string>
+    <string name="color_runtime_sslverify_continue">14842_Continue</string>
+    <string name="color_runtime_sslverify_msg">14841_There are problems with the security certificate for this site.</string>
+    <string name="color_runtime_sslverify_title">14843_Security warning</string>
+    <string name="color_runtime_warning_dialog_cancel">122869</string>
+    <string name="color_runtime_warning_dialog_disc">122874 %1$s %2$s</string>
+    <string name="color_runtime_warning_dialog_ok">122868</string>
+    <string name="color_runtime_warning_dialog_title">122875 %1$s</string>
+    <string name="fb_start_loading">4898</string>
+    <string name="feedback_app_name">122867</string>
+    <string name="mobile_and_wlan_network_not_connect_str">71139</string>
+    <string name="no_network_connect_str">71137</string>
+    <string name="user_network_remind_info">80138</string>
+</resources>

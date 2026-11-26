@@ -1,0 +1,32 @@
+# APKs, signing keys, and secrets (never commit)
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.prof
+*.profm
+.env
+.env.*
+google-services.json
+credentials.json
+
+# Decompiled intermediates and build caches
+decompiled/base/build/
+decompiled/base_pre_a13_bak/
+decompiled/arm64/
+decompiled/en/
+decompiled/xxhdpi/
+extracted/
+jadx_out/
+out/
+
+# Java class intermediates
+fallback_build/compat_cls/
+fallback_build/out_cls/
+fallback_build/src_cls/
+
+# Logs and python cache
+__pycache__/
+*.pyc
+agent_send*.txt
+*.log

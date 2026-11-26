@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/agent_website_preview_corner_radius" />
+    <gradient android:startColor="@color/agent_website_preview_gradient_top" android:endColor="@color/agent_website_preview_gradient_bottom" android:angle="270.0" />
+</shape>

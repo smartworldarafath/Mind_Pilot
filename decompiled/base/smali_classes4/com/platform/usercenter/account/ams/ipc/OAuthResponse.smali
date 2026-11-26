@@ -1,0 +1,64 @@
+.class public Lcom/platform/usercenter/account/ams/ipc/OAuthResponse;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation build Landroidx/annotation/Keep;
+.end annotation
+
+
+# instance fields
+.field private final authCode:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field private final state:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/platform/usercenter/account/ams/ipc/OAuthResponse;->authCode:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/platform/usercenter/account/ams/ipc/OAuthResponse;->state:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAuthCode()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    iget-object p0, p0, Lcom/platform/usercenter/account/ams/ipc/OAuthResponse;->authCode:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getState()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    iget-object p0, p0, Lcom/platform/usercenter/account/ams/ipc/OAuthResponse;->state:Ljava/lang/String;
+
+    return-object p0
+.end method

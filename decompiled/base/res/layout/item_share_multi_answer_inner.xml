@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_share_multi_answer_inner_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/share_answer_icon_image_view" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="@dimen/_8dp" android:layout_marginBottom="@dimen/_8dp" />
+        <TextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelPrimary" android:id="@id/share_answer_name_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_ai_name" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_6dp" android:lineHeight="@dimen/_20sp" android:textFontWeight="500" />
+    </LinearLayout>
+    <com.oplus.aiassistant.home.ui.widget.StreamMarkdownTextView android:textSize="16.0sp" android:textColor="?couiColorLabelPrimary" android:id="@id/share_answer_content_text_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_24sp" android:textFontWeight="400" />
+    <TextView android:textSize="16.0sp" android:textColor="?couiColorLabelTertiary" android:id="@id/share_answer_status_text_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8dp" android:fontFamily="OPPO Sans 4.0" android:textAlignment="viewStart" android:lineHeight="@dimen/_24dp" />
+</LinearLayout>

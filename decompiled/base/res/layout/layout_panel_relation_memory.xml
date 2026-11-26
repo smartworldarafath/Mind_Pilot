@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/coui_color_background_elevated" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@color/coui_color_background_elevated" android:layout_width="match_parent" android:layout_height="wrap_content" app:titleCenter="true" app:titleTextAppearance="?couiColorLabelTertiary" style="@style/Widget.COUI.Toolbar.Panel" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_relation_memory" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

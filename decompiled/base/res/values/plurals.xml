@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="agent_album_photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="agent_filepicker_folder_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="agent_filepicker_folder_items_in_total">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="agent_lane_c_desc_album_rename">
+        <item quantity="one">Rename the selected album? The photos in the album will not be modified. You can preview them before confirming.</item>
+        <item quantity="other">Rename the selected albums? The photos in the albums will not be modified. You can preview them before confirming.</item>
+    </plurals>
+    <plurals name="agent_lane_c_desc_tag_add">
+        <item quantity="one">Add tags for the selected file? You can preview or adjust them as needed before confirming.</item>
+        <item quantity="other">Add tags for the selected files? You can preview or adjust them as needed before confirming.</item>
+    </plurals>
+    <plurals name="agent_lane_c_desc_tag_rename">
+        <item quantity="one">Rename the tags for the selected file? You can preview or adjust them as needed before confirming.</item>
+        <item quantity="other">Rename the tags for the selected files? You can preview or adjust them as needed before confirming.</item>
+    </plurals>
+    <plurals name="ai_ask_related_content">
+        <item quantity="one">%s match</item>
+        <item quantity="other">%s matches</item>
+    </plurals>
+    <plurals name="aiaskui_app_lock_lock_app_count">
+        <item quantity="one">%d locked app</item>
+        <item quantity="other">%d locked apps</item>
+    </plurals>
+    <plurals name="ask_count_related_memories_found">
+        <item quantity="one">%1$d memory found</item>
+        <item quantity="other">%1$d memories found</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d of %2$d</item>
+        <item quantity="other">Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="delete_n_chat_title">
+        <item quantity="one">Delete %d round of chat?</item>
+        <item quantity="other">Delete %d rounds of chat?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="n_oral_memory">
+        <item quantity="one">%d voice memo</item>
+        <item quantity="other">%d voice memos</item>
+    </plurals>
+    <plurals name="n_reference">
+        <item quantity="one">%d reference</item>
+        <item quantity="other">%d references</item>
+    </plurals>
+    <plurals name="n_related_memories">
+        <item quantity="one">%d related memory</item>
+        <item quantity="other">%d related memories</item>
+    </plurals>
+    <plurals name="n_related_source">
+        <item quantity="one">%d related reference</item>
+        <item quantity="other">%d related references</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="select_n_chat">
+        <item quantity="one">%d round of chat selected</item>
+        <item quantity="other">%d rounds of chat selected</item>
+    </plurals>
+    <plurals name="stop_in_count">
+        <item quantity="one">Stopping in %d second…</item>
+        <item quantity="other">Stopping in %d seconds…</item>
+    </plurals>
+</resources>

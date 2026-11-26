@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/lane_c_tag_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_agent_result_tag_label" android:scaleType="fitCenter" android:contentDescription="@null" android:layout_marginStart="16.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/coui_color_label_primary" android:ellipsize="end" android:id="@id/lane_c_tag_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+    <com.coui.appcompat.checkbox.COUICheckBox android:id="@id/lane_c_tag_checkbox" android:focusable="false" android:clickable="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginStart="8.0dp" />
+</LinearLayout>

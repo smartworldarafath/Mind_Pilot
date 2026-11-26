@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardview.COUICardView android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="@dimen/awesome_case_card_height" android:foreground="@drawable/bg_awesome_case_card_stroke" app:cardBackgroundColor="?couiColorCardBackground" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="false" app:couiCardRoundCornerRadius="@dimen/_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/awesome_case_skeleton_cover" android:background="@drawable/bg_awesome_case_skeleton_cover" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.oplus.aiassistant.agent.awesomecases.ui.COUIScanningImageView android:id="@id/awesome_case_skeleton_cover_scanning" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="@dimen/awesome_case_skeleton_scanning_elevation" />
+    </FrameLayout>
+</com.coui.appcompat.cardview.COUICardView>

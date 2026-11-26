@@ -1,0 +1,264 @@
+.class public final Lnn1;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+# interfaces
+.implements Ljava/util/ListIterator;
+.implements Lrf1;
+
+
+# instance fields
+.field public el:I
+
+.field public eu:I
+
+.field public mt:Lkotlin/collections/builders/ListBuilder;
+
+.field public xd:I
+
+
+# virtual methods
+.method public final add(Ljava/lang/Object;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lnn1;->xl()V
+
+    iget-object v0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    iget v1, p0, Lnn1;->el:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    iput v2, p0, Lnn1;->el:I
+
+    invoke-virtual {v0, v1, p1}, Lkotlin/collections/builders/ListBuilder;->add(ILjava/lang/Object;)V
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Lnn1;->eu:I
+
+    invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
+
+    move-result p1
+
+    iput p1, p0, Lnn1;->xd:I
+
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .locals 1
+
+    iget v0, p0, Lnn1;->el:I
+
+    iget-object p0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-static {p0}, Lkotlin/collections/builders/ListBuilder;->access$getLength$p(Lkotlin/collections/builders/ListBuilder;)I
+
+    move-result p0
+
+    if-ge v0, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final hasPrevious()Z
+    .locals 0
+
+    iget p0, p0, Lnn1;->el:I
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 3
+
+    invoke-virtual {p0}, Lnn1;->xl()V
+
+    iget v0, p0, Lnn1;->el:I
+
+    iget-object v1, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-static {v1}, Lkotlin/collections/builders/ListBuilder;->access$getLength$p(Lkotlin/collections/builders/ListBuilder;)I
+
+    move-result v2
+
+    if-ge v0, v2, :cond_0
+
+    iget v0, p0, Lnn1;->el:I
+
+    add-int/lit8 v2, v0, 0x1
+
+    iput v2, p0, Lnn1;->el:I
+
+    iput v0, p0, Lnn1;->eu:I
+
+    invoke-static {v1}, Lkotlin/collections/builders/ListBuilder;->access$getBacking$p(Lkotlin/collections/builders/ListBuilder;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    iget p0, p0, Lnn1;->eu:I
+
+    aget-object p0, v0, p0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {}, Liu2;->tw()V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final nextIndex()I
+    .locals 0
+
+    iget p0, p0, Lnn1;->el:I
+
+    return p0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lnn1;->xl()V
+
+    iget v0, p0, Lnn1;->el:I
+
+    if-lez v0, :cond_0
+
+    add-int/lit8 v0, v0, -0x1
+
+    iput v0, p0, Lnn1;->el:I
+
+    iput v0, p0, Lnn1;->eu:I
+
+    iget-object v0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getBacking$p(Lkotlin/collections/builders/ListBuilder;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    iget p0, p0, Lnn1;->eu:I
+
+    aget-object p0, v0, p0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {}, Liu2;->tw()V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final previousIndex()I
+    .locals 0
+
+    iget p0, p0, Lnn1;->el:I
+
+    add-int/lit8 p0, p0, -0x1
+
+    return p0
+.end method
+
+.method public final remove()V
+    .locals 3
+
+    iget-object v0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-virtual {p0}, Lnn1;->xl()V
+
+    iget v1, p0, Lnn1;->eu:I
+
+    const/4 v2, -0x1
+
+    if-eq v1, v2, :cond_0
+
+    invoke-virtual {v0, v1}, Lkotlin/collections/builders/ListBuilder;->removeAt(I)Ljava/lang/Object;
+
+    iget v1, p0, Lnn1;->eu:I
+
+    iput v1, p0, Lnn1;->el:I
+
+    iput v2, p0, Lnn1;->eu:I
+
+    invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
+
+    move-result v0
+
+    iput v0, p0, Lnn1;->xd:I
+
+    return-void
+
+    :cond_0
+    const-string p0, "Call next() or previous() before removing element from the iterator."
+
+    invoke-static {p0}, Lt82;->ea(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final set(Ljava/lang/Object;)V
+    .locals 2
+
+    invoke-virtual {p0}, Lnn1;->xl()V
+
+    iget v0, p0, Lnn1;->eu:I
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_0
+
+    iget-object p0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-virtual {p0, v0, p1}, Lkotlin/collections/builders/ListBuilder;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_0
+    const-string p0, "Call next() or previous() before replacing element from the iterator."
+
+    invoke-static {p0}, Lt82;->ea(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final xl()V
+    .locals 1
+
+    iget-object v0, p0, Lnn1;->mt:Lkotlin/collections/builders/ListBuilder;
+
+    invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
+
+    move-result v0
+
+    iget p0, p0, Lnn1;->xd:I
+
+    if-ne v0, p0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-static {}, Lxl;->kd()V
+
+    return-void
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.button.COUIButton android:id="@id/play_update_now" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/play_update_action_margin_top" android:text="@string/update_now" android:layout_marginHorizontal="@dimen/play_update_action_margin_horizontal" app:animType="1" app:drawableColor="?couiColorPrimary" style="@style/COUIAlertDialogBottomButtonNewNormal.Recommend" />
+    <com.coui.appcompat.button.COUIButton android:id="@id/play_update_later" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/play_update_action_margin_between" android:layout_marginBottom="@dimen/play_update_action_margin_horizontal" android:text="@string/agent_maybe_later" android:layout_marginStart="@dimen/play_update_action_margin_horizontal" android:layout_marginEnd="@dimen/play_update_action_margin_horizontal" style="@style/COUIAlertDialogBottomButtonSecondary" />
+</LinearLayout>

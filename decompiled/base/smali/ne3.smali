@@ -1,0 +1,145 @@
+.class public final Lne3;
+.super Lqd3;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# instance fields
+.field public el:I
+
+.field public eu:Lec3;
+
+.field public mt:Lac3;
+
+
+# direct methods
+.method public constructor <init>(ILec3;)V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lac3;
+
+    const-wide/16 v1, 0x0
+
+    invoke-direct {v0, v1, v2}, Lac3;-><init>(J)V
+
+    iput-object v0, p0, Lne3;->mt:Lac3;
+
+    iput p1, p0, Lne3;->el:I
+
+    iput-object p2, p0, Lne3;->eu:Lec3;
+
+    return-void
+.end method
+
+.method public static eu(Ljava/lang/Object;)Lne3;
+    .locals 2
+
+    instance-of v0, p0, Lne3;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lne3;
+
+    return-object p0
+
+    :cond_0
+    if-eqz p0, :cond_1
+
+    new-instance v0, Lne3;
+
+    invoke-static {p0}, Lw53;->iu(Ljava/lang/Object;)Lw53;
+
+    move-result-object p0
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1}, Lw53;->tw(I)Lp83;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lac3;->tw(Ljava/lang/Object;)Lac3;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lne3;->mt:Lac3;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p0, v1}, Lw53;->tw(I)Lp83;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lac3;->tw(Ljava/lang/Object;)Lac3;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lac3;->hw()I
+
+    move-result v1
+
+    iput v1, v0, Lne3;->el:I
+
+    const/4 v1, 0x2
+
+    invoke-virtual {p0, v1}, Lw53;->tw(I)Lp83;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lec3;->eu(Ljava/lang/Object;)Lec3;
+
+    move-result-object p0
+
+    iput-object p0, v0, Lne3;->eu:Lec3;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    return-object v0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final vu()Lq43;
+    .locals 4
+
+    new-instance v0, Lb10;
+
+    invoke-direct {v0}, Lb10;-><init>()V
+
+    iget-object v1, p0, Lne3;->mt:Lac3;
+
+    invoke-virtual {v0, v1}, Lb10;->of(Lp83;)V
+
+    new-instance v1, Lac3;
+
+    iget v2, p0, Lne3;->el:I
+
+    int-to-long v2, v2
+
+    invoke-direct {v1, v2, v3}, Lac3;-><init>(J)V
+
+    invoke-virtual {v0, v1}, Lb10;->of(Lp83;)V
+
+    iget-object p0, p0, Lne3;->eu:Lec3;
+
+    invoke-virtual {v0, p0}, Lb10;->of(Lp83;)V
+
+    new-instance p0, Lr93;
+
+    const/4 v1, 0x1
+
+    invoke-direct {p0, v0, v1}, Lr93;-><init>(Lb10;I)V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Lr93;->xd:I
+
+    return-object p0
+.end method

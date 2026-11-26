@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/panel_root_container" android:background="?couiColorBackgroundElevatedWithCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/panel_body_scroll" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false" android:overScrollMode="ifContentScrolls">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/panel_image_header_root" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="52.0dp" android:paddingStart="20.0dp" android:paddingEnd="8.0dp">
+                    <TextView android:textSize="16.0dp" android:textColor="?couiColorPrimaryNeutral" android:gravity="start" android:id="@id/panel_image_header_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/agent_attach_add_image_title" android:layout_weight="1.0" android:fontFamily="OPPO Sans 4.0" android:textAlignment="viewStart" android:textFontWeight="600" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="16.0dp" android:textColor="?couiColorPrimary" android:id="@id/panel_view_all" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agent_attach_check_all" android:fontFamily="sans-serif-medium" android:layout_marginEnd="12.0dp" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/panel_permission_tip_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dp" android:layout_marginEnd="12.0dp">
+                            <TextView android:textSize="14.0dp" android:textColor="?couiColorSecondNeutral" android:id="@id/panel_permission_tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agent_attach_no_photo_access" android:includeFontPadding="false" android:fontFamily="sans-serif-medium" />
+                            <ImageView android:id="@id/panel_permission_tip_icon" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_agent_add_panel_info" android:importantForAccessibility="no" android:layout_marginStart="2.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/recent_photos_container" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+                    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/panel_recent_photos" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="98.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:id="@id/panel_header_divider" android:background="?couiColorDivider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.33000004dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" android:forceDarkAllowed="false" />
+            <LinearLayout android:orientation="vertical" android:id="@id/menu_list_container" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include android:id="@id/panel_file" layout="@layout/agent_item_attachment_menu" />
+                <include android:id="@id/panel_folder" layout="@layout/agent_item_attachment_menu" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/panel_confirm_container" android:layout_width="match_parent" android:layout_height="@dimen/_84dp">
+                <com.coui.appcompat.button.COUIButton android:textSize="16.0dp" android:gravity="center" android:layout_gravity="top" android:id="@id/btn_add_recent_photos" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16dp" android:minHeight="@dimen/_44dp" android:layout_marginStart="@dimen/_32dp" android:layout_marginEnd="@dimen/_32dp" style="@style/Widget.COUI.Button.Large.ButtonNew" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

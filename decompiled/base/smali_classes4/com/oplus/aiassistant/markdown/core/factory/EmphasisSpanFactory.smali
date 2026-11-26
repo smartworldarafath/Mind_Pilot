@@ -1,0 +1,38 @@
+.class public Lcom/oplus/aiassistant/markdown/core/factory/EmphasisSpanFactory;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+# interfaces
+.implements Lcom/oplus/aiassistant/markdown/core/SpanFactory;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getSpans(Lcom/oplus/aiassistant/markdown/core/MarkwonConfiguration;Lcom/oplus/aiassistant/markdown/core/RenderProps;)Ljava/lang/Object;
+    .locals 0
+    .param p1    # Lcom/oplus/aiassistant/markdown/core/MarkwonConfiguration;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/oplus/aiassistant/markdown/core/RenderProps;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    new-instance p0, Lcom/oplus/aiassistant/markdown/core/spans/EmphasisSpan;
+
+    invoke-direct {p0}, Lcom/oplus/aiassistant/markdown/core/spans/EmphasisSpan;-><init>()V
+
+    return-object p0
+.end method

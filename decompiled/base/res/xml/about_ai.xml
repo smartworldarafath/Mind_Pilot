@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.aboutpage.COUIAppInfoPreference android:selectable="false" android:key="app_info" app:appIcon="@drawable/about_app_icon" app:appName="@string/app_name" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/app_user_agreement" android:key="app_agreement" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/open_source_license" android:key="app_open_source_license" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

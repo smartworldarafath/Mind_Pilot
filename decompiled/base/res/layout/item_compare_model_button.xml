@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_item_root" android:background="@drawable/bg_model_compare" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/_48dp" android:paddingStart="@dimen/_8dp" android:paddingEnd="@dimen/_10dp" android:paddingVertical="@dimen/_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_compare_avatar" android:layout_width="18.0dp" android:layout_height="18.0dp" android:contentDescription="@string/select" android:layout_marginEnd="@dimen/_4dp" />
+    <TextView android:textSize="@dimen/compare_model_size" android:textColor="@color/compare_model_text_color" android:layout_gravity="center_vertical" android:id="@id/tv_compare_model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="OPlus Sans 4.0" android:lineHeight="@dimen/_14sp" android:textFontWeight="500" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/agent_progress_terminal_fill" android:pathData="M10,10m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path android:fillColor="@color/agent_progress_terminal_mark" android:pathData="M9.41667,6.5H10.58333C10.74443,6.5 10.875,6.63057 10.875,6.79167V10.58333C10.875,10.74443 10.74443,10.875 10.58333,10.875H9.41667C9.25557,10.875 9.125,10.74443 9.125,10.58333V6.79167C9.125,6.63057 9.25557,6.5 9.41667,6.5Z" />
+    <path android:fillColor="@color/agent_progress_terminal_mark" android:pathData="M10,12.625m-0.875,0a0.875,0.875 0,1 1,1.75 0a0.875,0.875 0,1 1,-1.75 0" />
+</vector>

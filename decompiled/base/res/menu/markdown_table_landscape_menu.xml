@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/markdown_table_tool_bar_export_land" android:id="@id/markdown_action_export" android:title="@string/markdown_save_as_image" app:showAsAction="always" />
+    <item android:icon="@drawable/markdown_table_tool_bar_share_land" android:id="@id/markdown_action_share" android:title="@string/markdown_share_as_image" app:showAsAction="always" />
+    <item android:icon="@drawable/markdown_table_tool_bar_copy_land" android:id="@id/markdown_action_copy" android:title="@string/markdown_copy" app:showAsAction="always" />
+</menu>

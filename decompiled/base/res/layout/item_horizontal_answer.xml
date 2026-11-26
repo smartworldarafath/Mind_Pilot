@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mainContainer" android:tag="layout/item_horizontal_answer_0" android:padding="0.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/aiNameLayout" android:tag="binding_1" android:paddingTop="@dimen/_8dp" android:paddingBottom="@dimen/_8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/aiAvatar" android:tag="binding_2" android:layout_width="24.0dp" android:layout_height="24.0dp" android:contentDescription="头像" />
+        <TextView android:textSize="@dimen/_16sp" android:textStyle="bold" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:id="@id/aiNameText" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_6dp" android:lineHeight="@dimen/_22sp" android:textFontWeight="500" />
+        <include android:id="@id/related_items_binding" layout="@layout/layout_reference_sources" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/contentContainer" android:layout_width="wrap_content" android:layout_height="0.0dp" android:maxWidth="@dimen/_302dp" android:minWidth="96.0dp" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/bubble_container" android:background="@drawable/bg_multi_answer_border" android:layout_width="wrap_content" android:layout_height="match_parent" android:minWidth="84.0dp" android:paddingHorizontal="@dimen/_16dp" android:paddingVertical="@dimen/_12dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/loadingContainer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_8dp">
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/loadingAnimation" android:layout_width="25.0dp" android:layout_height="24.0dp" app:lottie_loop="true" app:lottie_rawRes="@raw/answer_loading_lottie" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <com.oplus.aiassistant.home.ui.widget.MarkdownTextContainer android:id="@id/markdownContainer" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/multi_content_max_width">
+                    <com.oplus.aiassistant.home.ui.widget.StreamMarkdownTextView android:textSize="@dimen/_16sp" android:textColor="?couiColorLabelPrimary" android:id="@id/answerContentText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/multi_content_max_width" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_24sp" android:textFontWeight="400" app:maxWidthForTable="@dimen/multi_content_max_width" />
+                </com.oplus.aiassistant.home.ui.widget.MarkdownTextContainer>
+                <TextView android:textSize="16.0sp" android:textColor="#0066ff" android:id="@id/tv_open_in_browser" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8dp" android:text="@string/open_in_browser" android:lineHeight="@dimen/_24sp" />
+                <View android:id="@id/feedback_spacer" android:layout_width="0.0dp" android:layout_height="0.0dp" android:minHeight="0.0dp" android:layout_weight="1.0" />
+                <TextView android:textSize="16.0sp" android:textColor="?couiColorLabelSecondary" android:layout_gravity="start" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/multi_content_max_width" android:textAlignment="viewStart" android:lineHeight="@dimen/_24dp" />
+                <include android:id="@id/feedback_container_binding" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/feedback_container" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

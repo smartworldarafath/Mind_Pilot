@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="" />
+    <FrameLayout android:id="@id/image_container" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+        <com.oplus.aiassistant.home.ui.preview.PageIndicatorView android:layout_gravity="center_horizontal" android:id="@id/page_indicator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bottom_panel" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:minHeight="56.0dp">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_save_local" android:background="@drawable/bg_preview_button" android:layout_width="160.0dp" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp" android:paddingVertical="8.0dp" app:layout_constraintEnd_toStartOf="@id/ll_share" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_save_to_album" android:contentDescription="@string/image_preview_save_local" />
+            <TextView android:textSize="10.0sp" android:textColor="#e6ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/image_preview_save_local" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_share" android:background="@drawable/bg_preview_button" android:layout_width="160.0dp" android:layout_height="wrap_content" android:paddingVertical="8.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ll_save_local" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_share" android:contentDescription="@string/share" />
+            <TextView android:textSize="10.0sp" android:textColor="#e6ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

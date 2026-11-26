@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/awesome_cases_loading_section" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/awesome_cases_loading"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/awesome_cases_skeleton_tabs" android:paddingTop="@dimen/_16dp" android:paddingBottom="@dimen/_16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_18dp" android:paddingEnd="@dimen/_8dp">
+        <include android:id="@id/awesome_cases_skeleton_tab_1" layout="@layout/item_awesome_case_skeleton_tab" />
+        <include android:id="@id/awesome_cases_skeleton_tab_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/awesome_case_skeleton_tab_gap" layout="@layout/item_awesome_case_skeleton_tab" />
+        <include android:id="@id/awesome_cases_skeleton_tab_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/awesome_case_skeleton_tab_gap" layout="@layout/item_awesome_case_skeleton_tab" />
+    </LinearLayout>
+    <com.coui.appcompat.grid.COUIPercentWidthRecyclerView android:id="@id/awesome_cases_skeleton_recycler_view" android:paddingBottom="@dimen/_18dp" android:clickable="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:overScrollMode="always" android:layout_marginHorizontal="@dimen/_18dp" />
+</LinearLayout>

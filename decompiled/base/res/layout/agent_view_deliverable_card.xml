@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="top" android:orientation="horizontal" android:background="@drawable/bg_agent_deliverable_card" android:padding="@dimen/agent_deliverable_card_padding" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/deliverable_card_icon" layout="@layout/agent_view_deliverable_icon" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:importantForAccessibility="noHideDescendants" android:layout_marginStart="@dimen/agent_deliverable_card_icon_text_gap">
+        <TextView android:textAppearance="@style/couiTextHeadlineXS" android:textColor="?couiColorLabelPrimary" android:ellipsize="middle" android:id="@id/deliverable_card_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_deliverable_card_name_margin_top" android:minHeight="@dimen/_22sp" android:maxLines="1" android:includeFontPadding="false" android:lineHeight="@dimen/_22sp" android:textFontWeight="500" />
+        <TextView android:textAppearance="@style/couiTextBodyM" android:textColor="?couiColorLabelSecondary" android:ellipsize="end" android:id="@id/deliverable_card_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/agent_deliverable_card_meta_margin_top" android:layout_marginBottom="@dimen/agent_deliverable_card_meta_margin_bottom" android:minHeight="@dimen/_20sp" android:maxLines="1" android:includeFontPadding="false" android:lineHeight="@dimen/_20sp" android:textFontWeight="400" />
+    </LinearLayout>
+</LinearLayout>

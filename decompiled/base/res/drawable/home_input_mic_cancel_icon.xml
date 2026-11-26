@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="24.0dp" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/home_input_mic_cancel_circle" android:pathData="M12,1C18.0751,1 23,5.92487 23,12C22.9999,18.0751 18.0751,23 12,23C5.92491,23 1.00007,18.0751 1,12C1,5.92487 5.92487,1 12,1Z" />
+    <path android:fillColor="@color/home_input_mic_cancel_inner" android:pathData="M9.72549,8L14.27451,8A1.72549,1.72549 0,0 1,16 9.72549L16,14.27451A1.72549,1.72549 0,0 1,14.27451 16L9.72549,16A1.72549,1.72549 0,0 1,8 14.27451L8,9.72549A1.72549,1.72549 0,0 1,9.72549 8z" />
+</vector>

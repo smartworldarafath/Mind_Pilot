@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/bg_agent_website_preview_image" android:layout_width="match_parent" android:layout_height="@dimen/agent_website_preview_image_height" android:layout_marginTop="@dimen/agent_website_preview_image_inset" android:foreground="@drawable/bg_agent_website_preview_image_outline" android:importantForAccessibility="noHideDescendants" android:layout_marginHorizontal="@dimen/agent_website_preview_image_inset" android:clipToOutline="true">
+        <ImageView android:id="@id/website_preview_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="matrix" />
+        <com.oplus.aiassistant.agent.awesomecases.ui.COUIScanningImageView android:id="@id/website_preview_scanning" android:background="?couiColorContainerSolid" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <View android:layout_gravity="bottom" android:id="@id/website_preview_transition" android:background="@drawable/agent_website_preview_transition" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/agent_website_preview_transition_height" android:layout_marginBottom="@dimen/agent_website_preview_footer_height" android:importantForAccessibility="no" android:layout_marginHorizontal="@dimen/agent_website_preview_image_inset" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/website_preview_footer" android:layout_width="match_parent" android:layout_height="@dimen/agent_website_preview_footer_height">
+        <ImageView android:id="@id/website_preview_background" android:layout_width="match_parent" android:layout_height="@dimen/agent_website_preview_image_height" android:scaleType="matrix" android:translationY="@dimen/agent_website_preview_backdrop_offset" android:importantForAccessibility="no" android:layout_marginHorizontal="@dimen/agent_website_preview_image_inset" />
+        <View android:id="@id/website_preview_material" android:background="@color/agent_website_preview_footer_tint" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+        <View android:layout_gravity="top" android:background="@color/agent_deliverable_card_border" android:layout_width="match_parent" android:layout_height="@dimen/agent_deliverable_card_stroke_width" android:importantForAccessibility="no" />
+    </FrameLayout>
+</merge>

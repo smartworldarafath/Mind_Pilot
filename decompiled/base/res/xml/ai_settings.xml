@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="app_browse_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/app_oppo_ai" android:key="app_oplus_ai" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="app_personalized_category" app:title="@string/app_personalized_setting">
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/home_shortcut" android:key="app_shortcut" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:top_margin_type="large">
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/app_languages" android:key="app_language" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/export_voice_input_language" android:key="app_voice_input_language" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/settings_switch_env" android:key="app_switch_env" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/settings_fluid_cloud_debug" android:key="app_fluid_cloud_debug" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/settings_manus_debug" android:key="app_manus_debug" app:isPreferenceVisible="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.AccountStatusJumpPreference android:persistent="false" android:title="@string/account_status" android:key="account_status" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:top_margin_type="large">
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/permission_management" android:key="permission_management" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:title="@string/other" app:top_margin_type="large">
+        <com.oplus.settings.preference.VersionBetaPreference android:persistent="false" android:title="@string/app_version" android:key="version_number" app:couiAssignment="@string/version_check" app:isPreferenceVisible="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:key="about_oplus_ai" app:isPreferenceVisible="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/privacy" android:key="app_privacy" app:isPreferenceVisible="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="false" android:title="@string/help_feedback" android:key="help_and_feedback" app:isPreferenceVisible="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/preference_footer_disclaimer" android:title="@string/beta_description" android:selectable="false" android:key="settings_beta_disclaimer_footer" android:summary="@string/answer_lang_desc" app:couiShowDivider="false" />
+    <com.coui.appcompat.preference.COUIBottomPreference app:couiShowDivider="false" />
+</androidx.preference.PreferenceScreen>

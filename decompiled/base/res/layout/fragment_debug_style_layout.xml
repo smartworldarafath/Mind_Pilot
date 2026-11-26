@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <com.coui.appcompat.edittext.COUIEditText android:textSize="14.0dp" android:id="@id/debug_style_url_input" android:layout_width="0.0dp" android:layout_height="wrap_content" android:cursorVisible="true" android:layout_weight="1.0" />
+        <com.coui.appcompat.button.COUIButton android:gravity="center" android:id="@id/debug_style_confirm" android:layout_width="70.0dp" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="@string/alert_dialog_ok" style="" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <WebView android:id="@id/webext_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/debug_status_Layer" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</LinearLayout>

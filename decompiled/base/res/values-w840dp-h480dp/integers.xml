@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="grid_guide_column_bottom_sheet_dialog">6</integer>
+    <integer name="grid_guide_column_preference">8</integer>
+    <integer name="responsive_ui_column_count">@integer/inner_responsive_ui_column_12</integer>
+    <integer name="responsive_ui_extend_hierarchy_child_weight">6</integer>
+    <integer name="responsive_ui_extend_hierarchy_parent_weight">4</integer>
+</resources>

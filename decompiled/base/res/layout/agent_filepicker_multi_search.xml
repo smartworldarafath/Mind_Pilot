@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?couiColorBackgroundElevatedWithCard" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.searchview.COUISearchBar android:id="@id/filepicker_multi_search_bar" android:layout_width="match_parent" android:layout_height="@dimen/agent_filepicker_search_bar_height" android:layout_marginTop="@dimen/agent_filepicker_search_page_top_gap" app:functionalButtonText="@android:string/cancel" app:searchHint="@string/agent_filepicker_search_documents_hint" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/ten_dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/filepicker_multi_list" android:paddingBottom="@dimen/_72dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include layout="@layout/agent_filepicker_search_empty" />
+    </FrameLayout>
+</LinearLayout>

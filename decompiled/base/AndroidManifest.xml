@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.oplus.aiassistant" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="oplus.permission.OPLUS_COMPONENT_SAFE"/>
+    <uses-feature android:name="oplus.software.support.mindpilot" android:required="false"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="com.oplus.permission.safe.PRIVATE"/>
+    <uses-permission android:name="com.oplus.permission.safe.ASSISTANT"/>
+    <uses-permission android:name="com.oplus.permission.safe.SECURITY"/>
+    <uses-permission android:name="com.oplus.permission.safe.SETTINGS"/>
+    <uses-permission android:name="com.oplus.permission.safe.PROTECT"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <queries>
+        <provider android:authorities="com.oplus.aimemory.conversation"/>
+        <package android:name="com.oplus.aimemory"/>
+        <intent>
+            <action android:name="com.oplus.aimemory.action.SELECT_MEMORY"/>
+        </intent>
+        <provider android:authorities="com.oplus.statistics.provider"/>
+        <package android:name="com.oppo.quicksearchbox"/>
+        <package android:name="andes.oplus.documentsreader"/>
+        <package android:name="com.coloros.gallery3d"/>
+        <package android:name="com.oneplus.gallery"/>
+        <package android:name="com.coloros.filemanager"/>
+        <package android:name="com.oneplus.filemanager"/>
+        <package android:name="com.oppo.filemanager"/>
+        <intent>
+            <action android:name="com.oplus.claw.sdk.v2.AgentOSService"/>
+        </intent>
+        <package android:name="com.oplus.matrix"/>
+        <package android:name="com.oplus.claw"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.APP_BROWSER"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <package android:name="com.oplus.dmp"/>
+        <intent>
+            <action android:name="oplus.intent.action.filemanager.BROWSER_FILE"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+        </intent>
+        <package android:name="com.oneplus.account"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="*"/>
+        </intent>
+        <package android:name="com.coloros.note"/>
+        <package android:name="com.oneplus.note"/>
+        <package android:name="com.android.settings"/>
+        <package android:name="com.heytap.health"/>
+        <package android:name="com.coloros.calendar"/>
+        <package android:name="com.oplus.calendar"/>
+        <package android:name="com.google.android.calendar"/>
+        <package android:name="com.heytap.openid"/>
+        <package android:name="com.oplus.stdid"/>
+        <package android:name="com.coloros.assistantscreen"/>
+        <package android:name="com.oplus.metis"/>
+        <package android:name="com.oplus.pantanal.ums"/>
+        <package android:name="com.google.android.documentsui"/>
+        <package android:name="com.android.documentsui"/>
+        <package android:name="com.oplus.account"/>
+        <package android:name="com.heytap.usercenter"/>
+        <package android:name="com.heytap.vip"/>
+        <package android:name="com.oppo.usercenter"/>
+        <package android:name="com.oplus.vip"/>
+        <package android:name="com.oppo.service.account"/>
+        <package android:name="com.oplus.framework.network.drs"/>
+        <package android:name="com.oplus.aiunit"/>
+        <package android:name="com.coloros.ocrservice"/>
+        <package android:name="com.oplus.services"/>
+        <package android:name="com.heytap.htms"/>
+        <package android:name="com.heytap.mcs"/>
+    </queries>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="com.oplus.permission.safe.AUTHENTICATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.oppo.permission.safe.PRIVATE"/>
+    <uses-permission android:name="com.oplus.dmp.SearchProvider.PERMISSION"/>
+    <uses-permission android:name="com.oplus.dmp.IndexProvider.PERMISSION"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.oplus.permission.safe.AI_APP"/>
+    <uses-permission android:name="com.oplus.metis.factdata.permission.DATABASE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission android:name="com.oplus.aiassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.oplus.aiassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="false" android:fullBackupContent="@xml/backup_rules" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:localeConfig="@xml/locales_config" android:name="com.oplus.aiassistant.AppApplication" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.AITokyo">
+        <meta-data android:name="OppoPermissionKey" android:value="@string/permission_key"/>
+        <meta-data android:name="com.oplus.aiassistant.ICON" android:resource="@drawable/ic_launcher_for_memory"/>
+        <meta-data android:name="OsdkSecurityCode" android:value="ATBFAiB9U/6y+Rw8rdLdRRPn4JkbLDFpp78BMFENuns8dNDDTwIhAOhrdGBjWUi6ES4HDkFfBVtjA+gRtXST2QeONKl2C6eEao+ls09wbHVzTG9ja1BhdHRlcm5VdGlscy5jcnlwdG9FbmdDb21tYW5kJgAAAA=="/>
+        <meta-data android:name="com.oplus.ocs.card.AUTH_CODE" android:value="@string/fluid_card_ocs_auth_code"/>
+        <meta-data android:name="com.oplus.aiassistant.supports_subscription_card_launch" android:value="true"/>
+        <provider android:authorities="com.oplus.aiassistant.seedling.fluid.mind_pilot" android:enabled="true" android:exported="true" android:name="com.oplus.aiassistant.seedling.MindPilotSeedlingCardWidgetProvider" android:permission="com.oplus.permission.safe.ASSISTANT">
+            <intent-filter>
+                <action android:name="com.oplus.seedling.action.SEEDLING_CARD"/>
+            </intent-filter>
+            <meta-data android:name="oplus.seedling.provider" android:value="MindPilotFluidCard.upk"/>
+        </provider>
+        <provider android:authorities="com.oplus.aiassistant.subscriptioncard" android:enabled="true" android:exported="true" android:name="com.oplus.aiassistant.subscription.SubscriptionGreetingProvider" android:permission="com.oplus.permission.safe.ASSISTANT"/>
+        <provider android:authorities="com.oplus.aiassistant.subscriptioncard.discovery" android:enabled="@bool/subscription_card_registration_enabled" android:exported="true" android:name="com.oplus.aiassistant.subscription.SubscriptionRpkCardProvider" android:permission="com.oplus.permission.safe.ASSISTANT">
+            <intent-filter>
+                <action android:name="pantanal.card.action.RPKCARD_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="pantanal.card.provider.array" android:resource="@array/subscription_card_provider_array"/>
+            <meta-data android:name="subscription_card_2x2" android:resource="@xml/subscription_card_2x2"/>
+            <meta-data android:name="subscription_card_4x2" android:resource="@xml/subscription_card_4x2"/>
+        </provider>
+        <provider android:authorities="com.oplus.aiassistant.noviceguide" android:exported="true" android:name="com.oplus.aiassistant.NoviceGuideConsentProvider" android:permission="com.oppo.permission.safe.PRIVATE"/>
+        <service android:exported="false" android:name="com.oplus.aiassistant.fcm.AiAssistantFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.oplus.aiassistant.shell.AiAssistantShellActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar" android:windowSoftInputMode="stateUnchanged|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="bot-pubstatic-sgp.heytapimage.com"/>
+                <data android:path="/pilot/manus/oauth/callback"/>
+                <data android:path="/pilot/manus/account/return"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.SEND_QUERY_SELLMODE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+                <data android:mimeType="application/msword"/>
+                <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+                <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"/>
+                <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation"/>
+                <data android:mimeType="application/vnd.ms-excel"/>
+                <data android:mimeType="application/vnd.ms-powerpoint"/>
+                <data android:mimeType="text/csv"/>
+                <data android:mimeType="text/comma-separated-values"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="text/html"/>
+                <data android:mimeType="text/markdown"/>
+                <data android:mimeType="text/x-markdown"/>
+                <data android:mimeType="application/xhtml+xml"/>
+                <data android:mimeType="application/rtf"/>
+                <data android:mimeType="text/rtf"/>
+                <data android:mimeType="application/x-rtf"/>
+                <data android:mimeType="text/richtext"/>
+                <data android:mimeType="application/zip"/>
+                <data android:mimeType="application/x-rar-compressed"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.AWESOME_CASE_TRY_STYLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.OPEN_AGENT_SESSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.OPEN_ASK_SESSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.oplus.aiassistant.shell.subscription.SubscriptionCardLaunchAlias" android:permission="com.oplus.permission.safe.ASSISTANT" android:targetActivity="com.oplus.aiassistant.shell.AiAssistantShellActivity">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.OPEN_FROM_SUBSCRIPTION_CARD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="com.oplus.aiassistant.home.AiAssistantHomeActivity" android:targetActivity="com.oplus.aiassistant.shell.AiAssistantShellActivity"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.oplus.aiassistant.shell.SearchHomeShellActivity" android:process=":search" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity-alias android:exported="true" android:name="com.oplus.aiassistant.home.SearchHomeActivity" android:targetActivity="com.oplus.aiassistant.shell.SearchHomeShellActivity"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.home.ui.search.ChatSearchActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar.Search"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.home.ui.preview.ImagePreviewActivity" android:theme="@style/Theme.ImagePreview"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.oplus.aiassistant.home.voice.ui.activity.LanguageManageActivity" android:theme="@style/Theme.AITokyo.NoActionBar.Preference.ListOnly">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.LANGUAGE_MANAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.oplus.aiassistant.agent.keepalive.AgentRunForegroundService" android:stopWithTask="false"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.ui.AgentFilesPreviewActivity" android:theme="@style/Theme.AITokyo.NoActionBar"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.awesomecases.AwesomeCasesLibraryActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.awesomecases.AwesomeCaseReplaySessionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.library.LibraryActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.library.LibraryImageDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme.ImagePreview"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.agent.preview.LocalDocumentPreviewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/agent_tool_permission_title" android:name="com.oplus.aiassistant.agent.toolpermission.ToolPermissionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar.Preference">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.TOOL_PERMISSIONS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="oplus_search_config" android:resource="@xml/oplus_search_config"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.oplus.aiassistant.settings.SettingsActivity" android:permission="com.oplus.permission.safe.SETTINGS" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar.Preference">
+            <intent-filter>
+                <action android:name="com.oplus.setting.ai.action.SETTING_ENTRANCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.oplus.setting.ai.ID" android:value="10015000"/>
+            <meta-data android:name="com.oplus.setting.ai.ICON" android:resource="@drawable/setting_icon"/>
+            <meta-data android:name="com.oplus.setting.ai.FUNCTION_NAME" android:resource="@string/oppo_ai_name"/>
+            <meta-data android:name="com.oplus.setting.ai.AUXILIARY_TEXT" android:resource="@string/out_bundle_content"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.aiassistant.settings.ChatGptAccountActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar.Preference">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.CHAT_GPT_ACCOUNT_DETAILS"/>
+                <action android:name="com.oplus.aiassistant.action.CHAT_GPT_SUBSCRIPTION_UPGRADE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="upgrade_product_code" android:value="26010501"/>
+        <meta-data android:name="com.oplus.aiunit.auth_style" android:value="0"/>
+        <meta-data android:name="aiunit_download_enable" android:value="true"/>
+        <meta-data android:name="aiunit_download_group" android:value="ai_caption_dense"/>
+        <meta-data android:name="google_app_key" android:value="629750101180-2nj9qv9g89icau22qi19frhtdkt3mvvg.apps.googleusercontent.com"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.aiassistant.account.chatgpt.ChatGptOAuthActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AITokyo.NoActionBar">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.CHAT_GPT_OAUTH_LOGIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="true" android:name="com.oplus.aiassistant.account.AccountStateReceiver" android:permission="oplus.permission.OPLUS_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.usercenter.ACCOUNT_LOGIN"/>
+                <action android:name="oppo.intent.action.usercenter.ACCOUNT_LOGOUT"/>
+                <action android:name="com.usercenter.action.broadcast.USERINFO_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.oplus.aiassistant.imagepreview.ImagePreviewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.ImagePreview">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.IMAGE_PREVIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density|fontScale" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.aiassistant.markdown.ui.TableLandscapeActivity" android:screenOrientation="landscape" android:theme="@style/MarkdownTableLandscapeTheme" android:windowSoftInputMode="adjustNothing">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.markdown.ui.TableLandscapeActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.oplus.aiassistant.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/markdown_file_paths"/>
+        </provider>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.oplus.aiassistant.beginner.NoviceGuideActivity" android:permission="com.oplus.permission.safe.PRIVATE" android:theme="@style/Theme.AITokyo.NoActionBar">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.novice_guide"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|navigation|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.aiassistant.beginner.TextContentActivity" android:permission="oplus.permission.OPLUS_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/TextTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.oplus.aiassistant.action.OPEN_LICENSE"/>
+                <action android:name="com.oplus.aiassistant.action.AGREEMENT"/>
+                <action android:name="com.oplus.aiassistant.action.INFO_PROTECTION"/>
+                <action android:name="com.oplus.aiassistant.action.THIRD_LIST"/>
+                <action android:name="com.oplus.aiassistant.action.PRIVACY_POLICY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.picker.FolderPickerActivity" android:theme="@style/Theme.AiAssistantPicker.Translucent"/>
+        <activity android:exported="false" android:name="com.oplus.aiassistant.picker.multi.FileMultiPickerActivity" android:theme="@style/Theme.AiAssistantPicker.Translucent"/>
+        <provider android:authorities="com.oplus.aiassistant.account.open.sdk.AcOpenCoreProvider" android:enabled="true" android:exported="false" android:name="com.oplus.accountsdk.open.core.AcOpenCoreProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:label="" android:name="com.oplus.accountsdk.open.core.web.AcOpenWebActivity" android:screenOrientation="behind" android:theme="@style/AcOpenCoreNoneTitlebarTheme">
+            <intent-filter>
+                <action android:name="com.usercenter.action.activity.SDK_CORE_LOGIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:label="" android:name="com.oplus.accountsdk.open.core.web.AcOpenWebUrlSyncActivity" android:screenOrientation="behind" android:theme="@style/AcOpenCoreNoneTitlebarTheme">
+            <intent-filter>
+                <action android:name="com.usercenter.action.activity.SDK_CORE_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.usercenter.action.activity.SDK_CORE_VERIFY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.usercenter.action.activity.SDK_CORE_VERIFY_TEENAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.usercenter.action.activity.SDK_CORE_EXPLICIT_OAUTH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.oplus.aiassistant.ac_open_verify_sys_fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.oplus.accountsdk.open.core.AcOpenFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/ac_open_file_path"/>
+        </provider>
+        <meta-data android:name="color_material_enable" android:value="true"/>
+        <provider android:authorities="com.oplus.aiassistant.AcAccountBaseSdkInitProvider" android:enabled="true" android:exported="false" android:multiprocess="true" android:name="com.platform.usercenter.account.ams.provider.AcAccountBaseSdkInitProvider"/>
+        <provider android:authorities="com.oplus.aiassistant.account.ams.AcAccountSDKInitProvider" android:enabled="true" android:exported="false" android:name="com.platform.usercenter.account.ams.provider.AcAccountSdkInitProvider"/>
+        <meta-data android:name="upd_ac_service_sdk" android:value="1.4.5"/>
+        <provider android:authorities="com.oplus.aiassistant.WebExt.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.heytap.webview.extension.utils.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/webext_file_paths"/>
+        </provider>
+        <meta-data android:name="coui.support.appcompat.version" android:value="17.0.21-alphababc2fb"/>
+        <uses-library android:name="vendor-oplus-hardware-cryptoeng-V1.0" android:required="false"/>
+        <provider android:authorities="com.oplus.aiassistant.custom.DictProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.oplus.dmp.sdk.analyzer.DictFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/dict_paths"/>
+        </provider>
+        <meta-data android:name="upd_platform_account_net" android:value="2.0.8"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.oplus.aiassistant.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.oplus.aiassistant.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <provider android:authorities="com.oplus.aiassistant.FileShareProvider" android:enabled="true" android:exported="false" android:grantUriPermissions="true" android:name="com.oplus.pantanal.seedling.file.provider.FileShareProvider" android:readPermission="com.oplus.permission.safe.ASSISTANT">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_file_paths"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:launchMode="standard" android:name="com.customer.feedback.sdk.activity.FeedbackActivity" android:screenOrientation="behind" android:theme="@style/Fb_Style">
+            <intent-filter>
+                <action android:name="com.customer.feedback.START"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="fb" android:path="/main" android:scheme="fat"/>
+            </intent-filter>
+        </activity>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="com.oplus.aiassistant.UCAccountSDKInitProvider" android:enabled="true" android:exported="false" android:multiprocess="true" android:name="com.heytap.usercenter.accountsdk.utils.UCAccountSDKInitProvider"/>
+        <receiver android:exported="false" android:name="com.heytap.usercenter.accountsdk.utils.app.UserCenterOperateReceiver"/>
+        <receiver android:exported="true" android:name="com.heytap.usercenter.accountsdk.utils.app.UserCenterSupportLoginReceiver">
+            <intent-filter>
+                <action android:name="com.usercenter.action.receiver.SUPPORT_LOGIN"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="upd_base_account" android:value="2.6.3"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="dependencies:implementation:com.oplus.appfeature:settings" android:value="2.2.0"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.oplus.aiassistant.cryptokit_init" android:exported="false" android:multiprocess="false" android:name="com.andes.crypto.internal.CryptoKitInitProvider"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+    </application>
+</manifest>

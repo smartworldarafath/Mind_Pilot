@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/layout_reference_sources_0" android:background="@drawable/bg_related_items" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/_24dp" android:layout_marginStart="@dimen/_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:visibility="visible" android:layout_width="@dimen/_14dp" android:layout_height="@dimen/_14dp" android:src="@drawable/ic_sources_link" android:contentDescription="@string/sources" android:layout_marginStart="@dimen/_6dp" app:lottie_loop="false" app:lottie_rawRes="@raw/route_done" />
+    <TextView android:textSize="@dimen/_12sp" android:textColor="@color/coui_color_label_primary_variant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sources" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_4dp" android:lineHeight="@dimen/_16sp" android:textFontWeight="400" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sources_arrow" android:contentDescription="@string/reasoning" android:layout_marginHorizontal="@dimen/_8dp" />
+</LinearLayout>

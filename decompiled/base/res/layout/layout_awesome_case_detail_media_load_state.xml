@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/awesome_case_detail_media_loading_skeleton" android:background="@drawable/bg_awesome_case_skeleton_cover" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.oplus.aiassistant.agent.awesomecases.ui.COUIScanningImageView android:id="@id/awesome_case_detail_media_loading_scanning" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="@dimen/awesome_case_skeleton_scanning_elevation" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/awesome_case_detail_media_fail_group" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/awesome_case_detail_media_fail_icon" android:layout_width="@dimen/awesome_case_detail_media_fail_icon_size" android:layout_height="@dimen/awesome_case_detail_media_fail_icon_size" android:src="@drawable/ic_awesome_case_detail_net_err" android:contentDescription="@null" android:importantForAccessibility="no" />
+        <TextView android:textSize="@dimen/_16sp" android:textColor="?couiColorLabelSecondary" android:id="@id/awesome_case_detail_media_fail_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_20dp" android:text="@string/awesome_case_detail_media_loading_failed" android:fontFamily="sans-serif-medium" android:textFontWeight="500" />
+        <TextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelTheme" android:id="@id/awesome_case_detail_media_retry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8dp" android:text="@string/retry" android:fontFamily="sans-serif-medium" android:paddingHorizontal="@dimen/_12dp" android:paddingVertical="@dimen/awesome_case_detail_media_retry_padding" android:textFontWeight="500" />
+    </LinearLayout>
+</FrameLayout>

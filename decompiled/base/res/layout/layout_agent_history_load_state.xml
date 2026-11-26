@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/agent_history_loading_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.coui.appcompat.progressbar.COUILottieLoadingView android:id="@id/agent_history_loading_lottie" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.COUI.COUILottieLoadingView.Large" />
+        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/_14sp" android:textColor="@color/coui_color_label_tertiary" android:id="@id/agent_history_loading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12dp" android:text="@string/agent_mode_usage_loading" />
+    </LinearLayout>
+    <com.coui.appcompat.emptyview.COUIEmptyStateView android:layout_gravity="center" android:id="@id/agent_history_load_failed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:anim_autoPlay="false" app:emptyViewSizeType="medium" />
+</FrameLayout>

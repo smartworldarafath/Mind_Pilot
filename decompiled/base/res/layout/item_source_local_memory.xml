@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:tag="layout/item_source_local_memory_0" android:background="@drawable/bg_sources_online" android:padding="@dimen/_8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/source_local_memory_image_view" android:layout_width="@dimen/_36dp" android:layout_height="@dimen/_36dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/_36dp" android:layout_marginStart="@dimen/_4dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/coui_color_label_primary_variant" android:ellipsize="end" android:id="@id/source_local_memory_text_view" android:layout_width="90.0dp" android:layout_height="wrap_content" android:maxWidth="90.0dp" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_18sp" android:textFontWeight="500" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="@dimen/_12dp" android:layout_height="@dimen/_12dp" android:src="@drawable/mindspace_icon" android:contentDescription="@null" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/coui_color_label_secondary_variant" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mind_space" android:maxLines="1" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_2dp" android:lineHeight="@dimen/_18sp" android:textFontWeight="400" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

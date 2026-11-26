@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/deliverable_icon_slot" android:background="@drawable/bg_attachment_file_icon" android:layout_width="@dimen/agent_deliverable_icon_size" android:layout_height="@dimen/agent_deliverable_icon_size" android:importantForAccessibility="noHideDescendants"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/deliverable_file_icon" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+    <include android:id="@id/deliverable_download_state" layout="@layout/agent_view_deliverable_download_overlay" />
+</FrameLayout>

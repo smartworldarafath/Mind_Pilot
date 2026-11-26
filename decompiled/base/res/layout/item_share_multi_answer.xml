@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_share_multi_answer_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_16dp" android:paddingEnd="@dimen/_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/share_route_section" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.airbnb.lottie.LottieAnimationView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="@dimen/_8dp" android:layout_marginBottom="@dimen/_8dp" android:contentDescription="@null" app:lottie_autoPlay="false" app:lottie_progress="0.0" app:lottie_rawRes="@raw/avatar_loading" app:lottie_repeatCount="0" />
+            <TextView android:textSize="@dimen/_14sp" android:textColor="?couiColorLabelPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_ai_name" android:fontFamily="OPPO Sans 4.0" android:layout_marginStart="@dimen/_6dp" android:lineHeight="@dimen/_20sp" android:textFontWeight="500" />
+        </LinearLayout>
+        <com.oplus.aiassistant.home.ui.widget.StreamMarkdownTextView android:textSize="16.0sp" android:textColor="?couiColorLabelPrimary" android:id="@id/share_route_command_text_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_24sp" android:textFontWeight="400" app:mentionEnabled="true" />
+        <TextView android:textSize="16.0sp" android:textColor="?couiColorLabelTertiary" android:id="@id/share_route_generation_stopped_text_view" android:tag="binding_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8dp" android:fontFamily="OPPO Sans 4.0" android:lineHeight="@dimen/_24dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/share_answer_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

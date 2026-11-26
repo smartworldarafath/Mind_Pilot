@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:paddingTop="@dimen/_24dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0.0dp" android:minHeight="@dimen/agent_run_progress_header_height" android:paddingStart="@dimen/_24dp" android:paddingEnd="@dimen/_24dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/ProgressPanelTitleStyle" android:ellipsize="end" android:id="@id/runProgressTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agent_run_progress_title" android:maxLines="1" android:includeFontPadding="false" android:lineHeight="@dimen/_22dp" />
+    <TextView android:textAppearance="@style/ProgressPanelSubtitleStyle" android:ellipsize="end" android:id="@id/runProgressDuration" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4dp" android:maxLines="1" android:includeFontPadding="false" android:lineHeight="@dimen/_18sp" />
+</LinearLayout>

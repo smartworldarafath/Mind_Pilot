@@ -1,0 +1,83 @@
+.class abstract Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;
+.super Landroidx/recyclerview/widget/RecyclerView$AdapterDataObserver;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/coui/appcompat/viewpager/COUIViewPager2;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "DataSetChangeObserver"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$AdapterDataObserver;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/coui/appcompat/viewpager/COUIViewPager2$1;)V
+    .locals 0
+
+    .line 4
+    invoke-direct {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract onChanged()V
+.end method
+
+.method public final onItemRangeChanged(II)V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;->onChanged()V
+
+    return-void
+.end method
+
+.method public final onItemRangeChanged(IILjava/lang/Object;)V
+    .locals 0
+    .param p3    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    .line 4
+    invoke-virtual {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;->onChanged()V
+
+    return-void
+.end method
+
+.method public final onItemRangeInserted(II)V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;->onChanged()V
+
+    return-void
+.end method
+
+.method public final onItemRangeMoved(III)V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;->onChanged()V
+
+    return-void
+.end method
+
+.method public final onItemRangeRemoved(II)V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/viewpager/COUIViewPager2$DataSetChangeObserver;->onChanged()V
+
+    return-void
+.end method

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="agent_builtin_preset_actions">
+        <item>Find the photos from my beach trip last year and organise them into Landscapes, Portraits, Group Photos, Food and Accommodations, so I can post them on social media or make an album.</item>
+        <item>Organise my recent reimbursement documents, including invoices, itineraries, hotel bookings and payment screenshots, and sort them by month and expense category.</item>
+        <item>"I'm planning a 5-day trip to Japan's Kansai region, covering Osaka food, Kyoto temples, Nara deer and shopping. Put together a simple travel guide for me."</item>
+        <item>Turn my uploaded travel photos into a collage suitable for social media. Help me pick the photos and design the layout and caption.</item>
+        <item>"I'm setting up a pour-over coffee stand this weekend, featuring iced lattes and osmanthus Americanos. Help me design a promotional poster."</item>
+        <item>"I'm thinking about switching from a gas car to an EV, with a budget of around ¥200,000, mainly for city commuting. Help me analyse whether now is a good time to buy."</item>
+    </string-array>
+    <string-array name="agent_builtin_preset_displays">
+        <item>Find the photos from my beach trip last year</item>
+        <item>Organise my recent reimbursement documents</item>
+        <item>Turn my travel ideas into a guide</item>
+        <item>Create a travel photo collage from these photos</item>
+        <item>Design a promotional poster for my coffee stand</item>
+        <item>Help me research whether I should buy an EV</item>
+    </string-array>
+</resources>

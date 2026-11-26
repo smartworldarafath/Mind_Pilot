@@ -1,0 +1,51 @@
+.class final Lcom/google/android/gms/internal/auth-api/zbau;
+.super Lcom/google/android/gms/internal/auth-api/zbai;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# instance fields
+.field final synthetic zba:Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/auth-api/zbaw;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
+    .locals 0
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/auth-api/zbau;->zba:Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+    invoke-direct {p0}, Lcom/google/android/gms/internal/auth-api/zbai;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zbb(Lcom/google/android/gms/common/api/Status;Lcom/google/android/gms/auth/api/identity/SaveAccountLinkingTokenResult;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Lcom/google/android/gms/common/api/Status;->isSuccess()Z
+
+    move-result v0
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/auth-api/zbau;->zba:Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, p2}, Lcom/google/android/gms/tasks/TaskCompletionSource;->setResult(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_0
+    invoke-static {p1}, Lcom/google/android/gms/common/internal/ApiExceptionUtil;->fromStatus(Lcom/google/android/gms/common/api/Status;)Lcom/google/android/gms/common/api/ApiException;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/tasks/TaskCompletionSource;->setException(Ljava/lang/Exception;)V
+
+    return-void
+.end method

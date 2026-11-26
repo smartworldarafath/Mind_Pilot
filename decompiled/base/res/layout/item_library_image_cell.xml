@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/library_image_thumbnail" android:background="@drawable/bg_library_image_cell" android:layout_width="0.0dp" android:layout_height="0.0dp" android:scaleType="centerCrop" android:contentDescription="@null" android:forceDarkAllowed="false" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/library_image_cell_placeholder" android:background="@drawable/bg_library_image_skeleton_block" android:focusable="false" android:clickable="false" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/library_image_thumbnail" app:layout_constraintEnd_toEndOf="@id/library_image_thumbnail" app:layout_constraintStart_toStartOf="@id/library_image_thumbnail" app:layout_constraintTop_toTopOf="@id/library_image_thumbnail">
+        <com.oplus.aiassistant.agent.awesomecases.ui.COUIScanningImageView android:id="@id/library_image_skeleton_scanning" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="@dimen/awesome_case_skeleton_scanning_elevation" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/library_image_cell_error" android:background="@drawable/bg_library_image_load_err" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/library_image_thumbnail" app:layout_constraintEnd_toEndOf="@id/library_image_thumbnail" app:layout_constraintStart_toStartOf="@id/library_image_thumbnail" app:layout_constraintTop_toTopOf="@id/library_image_thumbnail">
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/_40dp" android:layout_height="@dimen/_40dp" android:src="@drawable/ic_library_image_load_err" android:contentDescription="@null" android:importantForAccessibility="no" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="18.0dp" android:width="18.0dp" android:viewportWidth="18.0" android:viewportHeight="18.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/coui_color_label_primary_variant" android:pathData="M8.997,3.973m-1.313,0a1.313,1.313 0,1 1,2.625 0a1.313,1.313 0,1 1,-2.625 0" />
+    <path android:fillColor="@color/coui_color_label_primary_variant" android:pathData="M8.997,8.998m-1.313,0a1.313,1.313 0,1 1,2.625 0a1.313,1.313 0,1 1,-2.625 0" />
+    <path android:fillColor="@color/coui_color_label_primary_variant" android:pathData="M8.997,14.024m-1.313,0a1.313,1.313 0,1 1,2.625 0a1.313,1.313 0,1 1,-2.625 0" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:baselineAligned="false">
+        <include android:id="@id/small_card_start" android:layout_width="@dimen/agent_ops_card_small_width" android:layout_height="@dimen/agent_ops_card_small_height" android:layout_marginEnd="@dimen/agent_ops_card_page_gap" layout="@layout/item_ops_card_small" />
+        <include android:id="@id/small_card_end" android:layout_width="@dimen/agent_ops_card_small_width" android:layout_height="@dimen/agent_ops_card_small_height" layout="@layout/item_ops_card_small" />
+    </LinearLayout>
+</FrameLayout>

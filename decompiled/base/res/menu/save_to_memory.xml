@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_msg_action_memory_20" android:id="@id/home_side_bar_edit_menu_delete" android:title="@string/save_as_memory" app:showAsAction="ifRoom" />
+</menu>

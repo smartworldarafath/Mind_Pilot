@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.chip.COUIChipTab android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/agent_filepicker_filter_chip_max_width" android:minWidth="@dimen/agent_filepicker_filter_chip_min_width" android:maxLines="1" android:checkable="true" android:fontFamily="sans-serif-medium" android:textFontWeight="500" app:chipIconApplyTint="false" style="@style/Widget.COUI.Chip.ChipTab"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

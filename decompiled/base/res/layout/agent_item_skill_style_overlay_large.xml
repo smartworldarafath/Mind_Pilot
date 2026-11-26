@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/style_block_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/style_block_image" android:layout_width="match_parent" android:layout_height="198.0dp">
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="?couiColorContainer8" app:cardCornerRadius="@dimen/agent_staging_image_corner_radius_large" app:cardElevation="0.0dp">
+            <FrameLayout android:id="@id/style_block_content" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.oplus.aiassistant.agent.input.skill.StylePanelPreviewImageView android:id="@id/style_block_preview" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+                <View android:layout_gravity="bottom" android:background="@drawable/agent_skill_style_caption_scrim" android:layout_width="match_parent" android:layout_height="50.0dp" android:importantForAccessibility="no" />
+                <TextView android:textSize="13.0dp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="start|center" android:layout_gravity="bottom" android:id="@id/style_block_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="11.0dp" android:minHeight="18.0dp" android:maxLines="2" android:includeFontPadding="false" android:fontFamily="sans-serif" android:textAlignment="viewStart" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" android:lineHeight="18.0dp" android:textFontWeight="500" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+</LinearLayout>

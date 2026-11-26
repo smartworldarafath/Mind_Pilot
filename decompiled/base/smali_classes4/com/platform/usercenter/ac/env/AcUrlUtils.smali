@@ -1,0 +1,58 @@
+.class public Lcom/platform/usercenter/ac/env/AcUrlUtils;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static encrypt(Ljava/lang/String;I)Ljava/lang/String;
+    .locals 3
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string p0, ""
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object p0
+
+    array-length v0, p0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_1
+
+    aget-byte v2, p0, v1
+
+    xor-int/2addr v2, p1
+
+    int-to-byte v2, v2
+
+    aput-byte v2, p0, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p1, Ljava/lang/String;
+
+    invoke-direct {p1, p0}, Ljava/lang/String;-><init>([B)V
+
+    return-object p1
+.end method

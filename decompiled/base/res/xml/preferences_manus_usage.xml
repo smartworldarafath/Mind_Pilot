@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="upgrade_now_category" app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.UpgradeNowPreference android:persistent="true" android:layout="@layout/preference_upgrade_now_manus" android:selectable="false" android:key="manus_upgrade_now_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="free_credits_category" app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.TopFreeCreditsPreference android:persistent="false" android:title="@string/agent_free_credits_label" android:selectable="false" android:key="free_credits_preference" app:couiAssignment="@string/manus_unknown_balance" app:couiAssignmentColor="@color/coui_color_label_primary" />
+        <com.oplus.settings.preference.TotalCreditPreference android:persistent="false" android:layout="@layout/preference_total_credit" android:selectable="false" android:key="unbind_total_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_free_credits_label" android:key="unbind_free_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_daily_refresh_credits" android:key="unbind_refresh_credits_preference" android:summary="@string/agent_daily_refresh_hint" app:couiShowDivider="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="connect_now_category" app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.ManusConnectNowPreference android:persistent="false" android:layout="@layout/preference_connect_now_manus" android:selectable="false" android:key="connect_now_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/settings_manus_debug" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUIPreference android:persistent="false" android:title="" android:selectable="false" android:key="usage_detail_preference" />
+        <com.coui.appcompat.preference.COUIPreference android:persistent="false" android:title="" android:selectable="false" android:key="status_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/agent_mode_usage_chatgpt_account" android:key="connected_category" app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.ManusAccountInfoPreference android:layout="@layout/preference_manus_account_info" android:key="manus_account_info_preference" />
+        <com.oplus.settings.preference.TotalCreditPreference android:persistent="false" android:layout="@layout/preference_total_credit" android:selectable="false" android:key="account_total_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_free_credits_label" android:key="account_free_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_monthly_credits" android:key="account_pro_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_addon_credits" android:key="account_addon_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_event_credits" android:key="account_event_credit_preference" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/agent_daily_refresh_credits" android:key="daily_refresh_preference" android:summary="@string/agent_daily_refresh_hint" app:couiShowDivider="false" />
+        <com.coui.appcompat.preference.COUIPreference android:persistent="false" android:layout="@layout/preference_subscription_divider_space" android:selectable="false" android:key="subscription_divider_space" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/agent_mode_usage_subscription" android:key="subscription_preference" app:couiAssignment="@string/agent_mode_usage_subscription_free" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="account_action_category" app:isPreferenceVisible="false">
+        <com.oplus.settings.preference.ManusBottomFillPreference android:persistent="false" android:layout="@layout/preference_manus_bottom_fill" android:selectable="false" android:key="bottom_fill_preference" />
+        <com.oplus.settings.preference.AccountActionButtonPreference android:persistent="false" android:layout="@layout/preference_account_operation_button" android:title="@string/agent_mode_usage_disconnect" android:selectable="false" android:key="account_action_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

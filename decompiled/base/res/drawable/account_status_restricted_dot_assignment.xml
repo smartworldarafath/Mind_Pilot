@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:drawable="@drawable/account_status_restricted_dot" android:insetLeft="0.0dp" android:insetRight="0.0dp" android:insetTop="@dimen/account_status_restricted_dot_vertical_offset" android:insetBottom="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/long_press_wave" android:layout_width="match_parent" android:layout_height="18.0dp" app:lottie_rawRes="@raw/aichat_new_cui_long_press_speech_wave" />
+</FrameLayout>

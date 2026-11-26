@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:elevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scrollview" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="always">
+        <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/coui_fl" android:paddingBottom="@dimen/_100dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_48dp" app:gridNumber="@integer/layout_grid_column_4" app:paddingType="listType" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

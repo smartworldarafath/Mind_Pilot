@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/files_preview_root" android:background="@color/agent_files_preview_page_background" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/files_preview_list" android:paddingBottom="@dimen/agent_files_preview_list_padding_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="always" android:paddingStart="@dimen/agent_files_preview_list_padding_horizontal" android:paddingEnd="@dimen/agent_files_preview_list_padding_horizontal" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" />
+    <com.coui.appcompat.toolbar.AppBarBlurOverlayView android:id="@id/files_preview_blur_overlay" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_behavior="com.coui.appcompat.toolbar.AppBarBlurOverlayBehavior" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/files_preview_app_bar" android:background="@color/agent_files_preview_page_background" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:hasDivider="false">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/files_preview_toolbar" android:background="@null" android:layout_width="match_parent" app:layout_scrollFlags="noScroll" style="@style/COUIToolBarInAppBarLayoutStyle" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

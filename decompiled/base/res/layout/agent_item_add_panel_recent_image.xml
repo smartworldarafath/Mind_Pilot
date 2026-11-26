@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="98.0dp" android:layout_height="98.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardView.COUIShadowCardView android:id="@id/agent_recent_image_cv" android:layout_width="match_parent" android:layout_height="match_parent" app:couiCardBackgroundColor="@android:color/transparent" app:couiCardCornerRadius="12.0dp" app:couiStrokeColor="@color/coui_color_divider" app:couiStrokeWidth="1.0px">
+        <ImageView android:id="@id/agent_recent_image_iv" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:importantForAccessibility="no" android:forceDarkAllowed="false" />
+        <View android:id="@id/agent_recent_image_overlay" android:background="@color/agent_add_panel_image_overlay" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false" />
+    </com.coui.appcompat.cardView.COUIShadowCardView>
+    <com.coui.appcompat.checkbox.COUICheckBox android:layout_gravity="end|bottom" android:id="@id/agent_recent_image_checkbox" android:focusable="false" android:visibility="visible" android:clickable="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="4.0dp" android:layout_marginEnd="4.0dp" />
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_behavior=""
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/default_style_toolbar" android:layout_width="match_parent" android:layout_height="@dimen/default_style_toolbar_height" android:layout_marginTop="@dimen/default_style_toolbar_top_margin" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/divider_line" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:layout_marginLeft="@dimen/default_style_divider_margin" android:layout_marginRight="@dimen/default_style_divider_margin" android:alpha="0.0" android:forceDarkAllowed="false" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <WebView android:id="@id/webext_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/default_status_Layer" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</LinearLayout>

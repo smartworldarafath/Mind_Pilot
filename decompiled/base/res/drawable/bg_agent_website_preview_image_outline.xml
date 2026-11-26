@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/agent_website_preview_image_radius" />
+    <stroke android:width="0.33000004dp" android:color="?couiColorDivider" />
+</shape>

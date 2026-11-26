@@ -1,0 +1,76 @@
+.class Lcom/heytap/msp/ipc/client/BinderManager$1$1;
+.super Ljava/lang/Object;
+.source "r8-map-id-73d22febfb981e75fe75301679cdf10e17d32d7da2c48c88787636f753a86cdf"
+
+# interfaces
+.implements Landroid/os/IBinder$DeathRecipient;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/heytap/msp/ipc/client/BinderManager$1;->onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lcom/heytap/msp/ipc/client/BinderManager$1;
+
+.field final synthetic val$componentName:Landroid/content/ComponentName;
+
+
+# direct methods
+.method public constructor <init>(Lcom/heytap/msp/ipc/client/BinderManager$1;Landroid/content/ComponentName;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/heytap/msp/ipc/client/BinderManager$1$1;->this$1:Lcom/heytap/msp/ipc/client/BinderManager$1;
+
+    iput-object p2, p0, Lcom/heytap/msp/ipc/client/BinderManager$1$1;->val$componentName:Landroid/content/ComponentName;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public binderDied()V
+    .locals 2
+
+    const-string v0, "BinderManager"
+
+    const-string v1, "binderDied"
+
+    invoke-static {v0, v1}, Lcom/heytap/msp/ipc/client/MspIPCLog;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/heytap/msp/ipc/client/BinderManager$1$1;->this$1:Lcom/heytap/msp/ipc/client/BinderManager$1;
+
+    iget-object v0, v0, Lcom/heytap/msp/ipc/client/BinderManager$1;->this$0:Lcom/heytap/msp/ipc/client/BinderManager;
+
+    invoke-static {v0}, Lcom/heytap/msp/ipc/client/BinderManager;->access$000(Lcom/heytap/msp/ipc/client/BinderManager;)Ljava/util/Map;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/heytap/msp/ipc/client/BinderManager$1$1;->this$1:Lcom/heytap/msp/ipc/client/BinderManager$1;
+
+    iget-object v1, v1, Lcom/heytap/msp/ipc/client/BinderManager$1;->val$key:Ljava/lang/String;
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/heytap/msp/ipc/client/BinderManager$IBinderInfo;
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/heytap/msp/ipc/client/BinderManager$1$1;->val$componentName:Landroid/content/ComponentName;
+
+    invoke-virtual {v0, p0}, Lcom/heytap/msp/ipc/client/BinderManager$IBinderInfo;->notifyListenerServiceDisconnected(Landroid/content/ComponentName;)V
+
+    :cond_0
+    return-void
+.end method
