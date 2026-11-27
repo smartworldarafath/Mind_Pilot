@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="TEE LOCKED">
+  <defs>
+    <clipPath id="clip_status_tee_locked_svg"><rect x="0.5" y="0.5" width="95" height="23" rx="11.5"/></clipPath>
+    <linearGradient id="bg_status_tee_locked_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2028" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#13151B" stop-opacity="0.98"/>
+    </linearGradient>
+    <radialGradient id="glow_status_tee_locked_svg" cx="18%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="lip_status_tee_locked_svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip_status_tee_locked_svg)">
+    <rect x="0.5" y="0.5" width="95" height="23" rx="11.5" fill="url(#bg_status_tee_locked_svg)"/>
+    <rect x="0.5" y="0.5" width="95" height="23" rx="11.5" fill="url(#glow_status_tee_locked_svg)"/>
+    <rect x="1" y="1" width="94" height="22" rx="11.0" fill="none" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="8.4" y1="1.1" x2="87.6" y2="1.1" stroke="url(#lip_status_tee_locked_svg)" stroke-width="1"/>
+  </g>
+  <rect x="0.5" y="0.5" width="95" height="23" rx="11.5" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="11.5" cy="12.0" r="4.8" fill="#F07167" fill-opacity="0.22"/>
+  <circle cx="11.5" cy="12.0" r="2.7" fill="#F07167"></circle>
+  <g fill="#FCA5A5">
+  <path transform="translate(21.00,15.60) scale(0.00488,-0.00488)" d="M1171 1171H762V0H438V1171H31V1434H1171Z"/>
+  <path transform="translate(27.31,15.60) scale(0.00488,-0.00488)" d="M1024 0H164V1434H991V1171H487V852H956V590H487V262H1024Z"/>
+  <path transform="translate(33.08,15.60) scale(0.00488,-0.00488)" d="M1024 0H164V1434H991V1171H487V852H956V590H487V262H1024Z"/>
+  <path transform="translate(42.06,15.60) scale(0.00488,-0.00488)" d="M1018 0H164V1434H487V262H1018Z"/>
+  <path transform="translate(47.63,15.60) scale(0.00488,-0.00488)" d="M770 -25Q462 -25 268.0 175.5Q74 376 74 698Q74 1038 271.0 1248.0Q468 1458 793 1458Q1100 1458 1289.5 1257.0Q1479 1056 1479 727Q1479 389 1282.5 182.0Q1086 -25 770 -25ZM784 1180Q614 1180 514.0 1052.5Q414 925 414 715Q414 502 514.0 378.0Q614 254 776 254Q943 254 1041.0 374.5Q1139 495 1139 709Q1139 932 1044.0 1056.0Q949 1180 784 1180Z"/>
+  <path transform="translate(55.66,15.60) scale(0.00488,-0.00488)" d="M1192 51Q1035 -25 782 -25Q452 -25 263.0 169.0Q74 363 74 686Q74 1030 286.5 1244.0Q499 1458 838 1458Q1048 1458 1192 1405V1094Q1048 1180 864 1180Q662 1180 538.0 1053.0Q414 926 414 709Q414 501 531.0 377.5Q648 254 846 254Q1035 254 1192 346Z"/>
+  <path transform="translate(62.35,15.60) scale(0.00488,-0.00488)" d="M1356 0H948L530 623Q518 641 492 702H487V0H164V1434H487V756H492Q504 784 532 836L928 1434H1313L813 750Z"/>
+  <path transform="translate(69.29,15.60) scale(0.00488,-0.00488)" d="M1024 0H164V1434H991V1171H487V852H956V590H487V262H1024Z"/>
+  <path transform="translate(75.06,15.60) scale(0.00488,-0.00488)" d="M164 0V1434H672Q1436 1434 1436 735Q1436 400 1227.5 200.0Q1019 0 672 0ZM487 1171V262H647Q857 262 976.5 388.0Q1096 514 1096 731Q1096 936 977.5 1053.5Q859 1171 645 1171Z"/>
+  </g>
+</svg>

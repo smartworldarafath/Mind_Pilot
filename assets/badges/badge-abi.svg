@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="30" viewBox="0 0 147 30" role="img" aria-label="ABI: arm64-v8a">
+  <defs>
+    <clipPath id="clip_badge_abi_svg"><rect x="0.5" y="0.5" width="146" height="29" rx="14.5"/></clipPath>
+    <clipPath id="pclip_badge_abi_svg"><rect x="56.4" y="3.0" width="87.6" height="24.0" rx="12.0"/></clipPath>
+    <linearGradient id="glass_badge_abi_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25272F" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#191B22" stop-opacity="0.97"/>
+      <stop offset="100%" stop-color="#1D1F28" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="wash_badge_abi_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    </linearGradient>
+    <radialGradient id="aura_badge_abi_svg" cx="82%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#5390F5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pillbg_badge_abi_svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5390F5" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="pillsheen_badge_abi_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="rim_badge_abi_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="lip_top_badge_abi_svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lip_bot_badge_abi_svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh_badge_abi_svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip_badge_abi_svg)">
+    <rect x="0.5" y="0.5" width="146" height="29" rx="14.5" fill="url(#glass_badge_abi_svg)"/>
+    <rect x="0.5" y="0.5" width="146" height="29" rx="14.5" fill="url(#aura_badge_abi_svg)"/>
+    <rect x="0.5" y="0.5" width="146" height="29" rx="14.5" fill="url(#wash_badge_abi_svg)"/>
+    <!-- Nested ColorOS 17 active segment pill -->
+    <g clip-path="url(#pclip_badge_abi_svg)">
+      <rect x="56.4" y="3.0" width="87.6" height="24.0" rx="12.0" fill="url(#pillbg_badge_abi_svg)"/>
+      <rect x="56.4" y="3.0" width="87.6" height="24.0" rx="12.0" fill="url(#pillsheen_badge_abi_svg)"/>
+      <rect x="56.9" y="3.5" width="86.6" height="23.0" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="0.9"/>
+    </g>
+    <rect x="-70" y="0" width="54" height="30" fill="url(#sh_badge_abi_svg)" transform="skewX(-22)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="297 0" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <!-- 3D Inner Rim + Top/Bottom Specular Lips -->
+    <rect x="1" y="1" width="145" height="28" rx="14.0" fill="none" stroke="url(#rim_badge_abi_svg)" stroke-width="1"/>
+    <line x1="10.5" y1="1.1" x2="136.5" y2="1.1" stroke="url(#lip_top_badge_abi_svg)" stroke-width="1.1"/>
+    <line x1="10.5" y1="28.9" x2="136.5" y2="28.9" stroke="url(#lip_bot_badge_abi_svg)" stroke-width="0.9"/>
+  </g>
+  <!-- Outer subtle edge for crisp legibility on Light and Dark GitHub -->
+  <rect x="0.5" y="0.5" width="146" height="29" rx="14.5" fill="none" stroke="#000000" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(10.0, 8.0)"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8" fill="none" stroke="#709FEA" stroke-width="1.4"/><rect x="5.4" y="5.4" width="3.2" height="3.2" rx="0.7" fill="#709FEA"/><path d="M5.5 1.5 V3.3 M8.5 1.5 V3.3 M5.5 10.7 V12.5 M8.5 10.7 V12.5 M1.5 5.5 H3.3 M1.5 8.5 H3.3 M10.7 5.5 H12.5 M10.7 8.5 H12.5" stroke="#709FEA" stroke-width="1.2" stroke-linecap="round"/></g>
+  <g fill="#E2E4EA">
+  <path transform="translate(30.00,19.05) scale(0.00513,-0.00513)" d="M1355 0H1094L965 365H401L277 0H17L554 1434H822ZM902 559 703 1131Q694 1159 684 1221H680Q671 1164 660 1131L463 559Z"/>
+  <path transform="translate(37.50,19.05) scale(0.00513,-0.00513)" d="M177 0V1434H632Q840 1434 961.5 1343.0Q1083 1252 1083 1106Q1083 984 1014.0 894.0Q945 804 823 766V762Q971 745 1059.5 652.5Q1148 560 1148 412Q1148 228 1003.0 114.0Q858 0 637 0ZM414 1243V835H568Q692 835 762.5 893.5Q833 952 833 1059Q833 1243 587 1243ZM414 644V190H617Q750 190 822.5 251.5Q895 313 895 421Q895 644 586 644Z"/>
+  <path transform="translate(44.29,19.05) scale(0.00513,-0.00513)" d="M421 0H176V1434H421Z"/>
+  </g>
+  <g fill="#FFFFFF">
+  <path transform="translate(67.35,19.20) scale(0.00527,-0.00527)" d="M1425 0H1073L971 319H461L360 0H10L532 1434H915ZM897 567 743 1049Q726 1103 719 1178H711Q706 1115 686 1053L530 567Z"/>
+  <path transform="translate(75.30,19.20) scale(0.00527,-0.00527)" d="M1367 0H996L773 369Q748 411 725.0 444.0Q702 477 678.5 500.5Q655 524 629.5 536.5Q604 549 574 549H487V0H164V1434H676Q1198 1434 1198 1044Q1198 969 1175.0 905.5Q1152 842 1110.0 791.0Q1068 740 1008.5 703.0Q949 666 876 645V641Q908 631 938.0 608.5Q968 586 996.0 556.0Q1024 526 1049.5 491.5Q1075 457 1096 424ZM487 1192V793H627Q731 793 794 853Q858 914 858 1004Q858 1192 633 1192Z"/>
+  <path transform="translate(82.70,19.20) scale(0.00527,-0.00527)" d="M1798 0H1479V858Q1479 997 1491 1165H1483Q1458 1033 1438 975L1102 0H838L496 965Q482 1004 451 1165H442Q455 953 455 793V0H164V1434H637L930 584Q965 482 981 379H987Q1014 498 1044 586L1337 1434H1798Z"/>
+  <path transform="translate(93.38,19.20) scale(0.00527,-0.00527)" d="M1110 477Q1110 371 1073.0 279.0Q1036 187 970.0 119.5Q904 52 813.0 13.5Q722 -25 614 -25Q493 -25 397.5 20.0Q302 65 236.0 150.5Q170 236 135.0 360.0Q100 484 100 641Q100 826 145.5 976.5Q191 1127 275.5 1234.0Q360 1341 480.0 1399.5Q600 1458 750 1458Q916 1458 1008 1419V1155Q899 1217 770 1217Q690 1217 625.0 1186.0Q560 1155 513.5 1098.0Q467 1041 440.5 960.5Q414 880 412 781H418Q520 922 719 922Q808 922 880.0 890.0Q952 858 1003.0 799.5Q1054 741 1082.0 659.0Q1110 577 1110 477ZM801 457Q801 688 612 688Q569 688 534.0 672.0Q499 656 474.0 627.0Q449 598 435.5 558.5Q422 519 422 471Q422 418 436.0 372.0Q450 326 475.5 291.5Q501 257 536.0 237.0Q571 217 614 217Q657 217 691.5 234.5Q726 252 750.5 283.5Q775 315 788.0 359.5Q801 404 801 457Z"/>
+  <path transform="translate(99.94,19.20) scale(0.00527,-0.00527)" d="M952 1434V530H1124V294H952V0H664V294H39V541Q122 634 211.0 744.5Q300 855 383.0 972.0Q466 1089 537.5 1207.5Q609 1326 659 1434ZM322 530H664V1031Q629 966 588.0 899.5Q547 833 502.0 768.5Q457 704 411.0 643.5Q365 583 322 530Z"/>
+  <path transform="translate(106.51,19.20) scale(0.00527,-0.00527)" d="M690 436H143V657H690Z"/>
+  <path transform="translate(111.22,19.20) scale(0.00527,-0.00527)" d="M1358 1434 864 0H498L10 1434H358L657 436Q681 355 686 293H692Q699 360 723 440L1020 1434Z"/>
+  <path transform="translate(118.78,19.20) scale(0.00527,-0.00527)" d="M80 386Q80 446 97.5 501.5Q115 557 150.0 604.5Q185 652 237.5 689.5Q290 727 361 751Q252 805 192.0 889.5Q132 974 132 1077Q132 1159 166.5 1229.0Q201 1299 262.0 1350.0Q323 1401 407.5 1429.5Q492 1458 592 1458Q694 1458 779.0 1429.5Q864 1401 925.5 1350.5Q987 1300 1021.0 1231.0Q1055 1162 1055 1081Q1055 979 991.0 895.5Q927 812 814 758Q884 734 937.0 696.5Q990 659 1026.0 611.0Q1062 563 1080.0 506.5Q1098 450 1098 389Q1098 297 1061.0 221.5Q1024 146 956.5 91.5Q889 37 795.5 7.0Q702 -23 589 -23Q478 -23 384.5 6.5Q291 36 223.5 90.0Q156 144 118.0 219.5Q80 295 80 386ZM379 413Q379 364 394.0 325.0Q409 286 437.0 259.0Q465 232 503.5 217.5Q542 203 590 203Q636 203 674.5 218.0Q713 233 741.0 260.0Q769 287 785.0 326.0Q801 365 801 413Q801 456 786.0 495.0Q771 534 743.0 562.5Q715 591 676.5 608.0Q638 625 590 625Q545 625 506.0 609.5Q467 594 439.0 565.5Q411 537 395.0 498.0Q379 459 379 413ZM423 1048Q423 1010 436.5 976.5Q450 943 473.0 918.5Q496 894 527.5 880.0Q559 866 594 866Q630 866 661.0 880.0Q692 894 715.5 919.0Q739 944 752.5 977.0Q766 1010 766 1048Q766 1087 753.0 1120.5Q740 1154 716.5 1178.5Q693 1203 661.5 1217.0Q630 1231 594 1231Q556 1231 524.5 1216.5Q493 1202 470.5 1177.5Q448 1153 435.5 1119.5Q423 1086 423 1048Z"/>
+  <path transform="translate(125.34,19.20) scale(0.00527,-0.00527)" d="M1425 0H1073L971 319H461L360 0H10L532 1434H915ZM897 567 743 1049Q726 1103 719 1178H711Q706 1115 686 1053L530 567Z"/>
+  </g>
+</svg>

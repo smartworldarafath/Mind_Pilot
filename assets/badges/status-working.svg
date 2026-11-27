@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="24" viewBox="0 0 86 24" role="img" aria-label="WORKING">
+  <defs>
+    <clipPath id="clip_status_working_svg"><rect x="0.5" y="0.5" width="85" height="23" rx="11.5"/></clipPath>
+    <linearGradient id="bg_status_working_svg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2028" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#13151B" stop-opacity="0.98"/>
+    </linearGradient>
+    <radialGradient id="glow_status_working_svg" cx="18%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#00C05A" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00C05A" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="lip_status_working_svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip_status_working_svg)">
+    <rect x="0.5" y="0.5" width="85" height="23" rx="11.5" fill="url(#bg_status_working_svg)"/>
+    <rect x="0.5" y="0.5" width="85" height="23" rx="11.5" fill="url(#glow_status_working_svg)"/>
+    <rect x="1" y="1" width="84" height="22" rx="11.0" fill="none" stroke="#00C05A" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="8.4" y1="1.1" x2="77.6" y2="1.1" stroke="url(#lip_status_working_svg)" stroke-width="1"/>
+  </g>
+  <rect x="0.5" y="0.5" width="85" height="23" rx="11.5" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="11.5" cy="12.0" r="4.8" fill="#3FB950" fill-opacity="0.22"/>
+  <circle cx="11.5" cy="12.0" r="2.7" fill="#3FB950"><animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/></circle>
+  <g fill="#6EE7B7">
+  <path transform="translate(21.00,15.60) scale(0.00488,-0.00488)" d="M2040 1434 1661 0H1303L1065 920Q1046 992 1042 1081H1038Q1029 983 1012 920L768 0H395L18 1434H371L573 479Q586 418 592 315H598Q602 392 627 483L887 1434H1233L1468 471Q1481 418 1491 317H1495Q1499 396 1516 477L1714 1434Z"/>
+  <path transform="translate(31.50,15.60) scale(0.00488,-0.00488)" d="M770 -25Q462 -25 268.0 175.5Q74 376 74 698Q74 1038 271.0 1248.0Q468 1458 793 1458Q1100 1458 1289.5 1257.0Q1479 1056 1479 727Q1479 389 1282.5 182.0Q1086 -25 770 -25ZM784 1180Q614 1180 514.0 1052.5Q414 925 414 715Q414 502 514.0 378.0Q614 254 776 254Q943 254 1041.0 374.5Q1139 495 1139 709Q1139 932 1044.0 1056.0Q949 1180 784 1180Z"/>
+  <path transform="translate(39.53,15.60) scale(0.00488,-0.00488)" d="M1367 0H996L773 369Q748 411 725.0 444.0Q702 477 678.5 500.5Q655 524 629.5 536.5Q604 549 574 549H487V0H164V1434H676Q1198 1434 1198 1044Q1198 969 1175.0 905.5Q1152 842 1110.0 791.0Q1068 740 1008.5 703.0Q949 666 876 645V641Q908 631 938.0 608.5Q968 586 996.0 556.0Q1024 526 1049.5 491.5Q1075 457 1096 424ZM487 1192V793H627Q731 793 794 853Q858 914 858 1004Q858 1192 633 1192Z"/>
+  <path transform="translate(46.51,15.60) scale(0.00488,-0.00488)" d="M1356 0H948L530 623Q518 641 492 702H487V0H164V1434H487V756H492Q504 784 532 836L928 1434H1313L813 750Z"/>
+  <path transform="translate(53.45,15.60) scale(0.00488,-0.00488)" d="M487 0H164V1434H487Z"/>
+  <path transform="translate(57.07,15.60) scale(0.00488,-0.00488)" d="M1454 0H1128L537 901Q485 980 465 1020H461Q469 944 469 788V0H164V1434H512L1081 561Q1120 502 1153 444H1157Q1149 494 1149 641V1434H1454Z"/>
+  <path transform="translate(65.42,15.60) scale(0.00488,-0.00488)" d="M1341 96Q1131 -25 819 -25Q473 -25 273.5 166.5Q74 358 74 694Q74 1032 292.0 1245.0Q510 1458 872 1458Q1100 1458 1274 1395V1092Q1108 1188 868 1188Q667 1188 540.5 1057.5Q414 927 414 709Q414 488 527.5 367.0Q641 246 834 246Q950 246 1018 279V559H731V817H1341Z"/>
+  </g>
+</svg>
