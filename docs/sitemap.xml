@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://smartworldarafath.github.io/Mind_Pilot/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/smartworldarafath/Mind_Pilot/main/assets/banner-overview.png</image:loc>
+      <image:title>Mind Pilot Universal Overview — ColorOS AI Assistant for Android 13 to 16+</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://smartworldarafath.github.io/Mind_Pilot/screenshots/01-agent-home.png</image:loc>
+      <image:title>Mind Pilot Agent Home Screen on Non-Oppo Android</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://smartworldarafath.github.io/Mind_Pilot/screenshots/02-ask-mode.png</image:loc>
+      <image:title>Mind Pilot Multi-Model Ask Mode with Gemini, Perplexity, and GPT</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,30 @@
+# Mind Pilot Universal (com.oplus.aiassistant)
+
+> Oppo's ColorOS Mind Pilot AI Assistant (`v17.5.18`) patched into a single universal APK for any 64-bit (`arm64-v8a`) Android 13, 14, 15, or 16+ phone without root access.
+
+- **Official Repository:** https://github.com/smartworldarafath/Mind_Pilot
+- **Latest APK Release:** https://github.com/smartworldarafath/Mind_Pilot/releases/latest
+- **Landing Page:** https://smartworldarafath.github.io/Mind_Pilot/
+- **Package Name:** `com.oplus.aiassistant`
+- **Base Version:** `17.5.18` (`versionCode 17050018`)
+- **Android Support:** Android 13–16+ (`minSdkVersion 33`, `targetSdkVersion 36`), `arm64-v8a`, 16 KB page-aligned (`zipalign -P 16`)
+- **Root Required:** No
+
+## Summary
+
+Stock Oppo Mind Pilot builds ship inside recent ColorOS firmware as multi-part split APKs locked to `minSdkVersion 35` (Android 15) and Oppo's proprietary `com.oplus.matrix` background runtime, with R8 constant-folding Android version checks below API 35. Mind Pilot Universal merges all native libraries, `xxhdpi` assets, and locales into one standalone APK, restores 22+ AndroidX and ART compatibility checks in `Api33Compat` (`classes7.dex`), backports Java 21 / ART APIs (`ClassValue`, `SequencedCollection`, `List.addFirst`), and routes GPT Agent queries and ChatGPT OAuth through `LocalFallbackBridge` + `LocalGptAgentFallback` (`classes6.dex`).
+
+## Feature Compatibility Matrix
+
+- **Single-APK Installation:** Working. No Split APKs Installer (SAI) or `adb install-multiple` required.
+- **Ask Mode (Gemini, Perplexity, GPT):** Working. Multi-model chat with SSE streaming, follow-up chips, copy, share, and markdown rendering with API 33 `CodeSpan` character-bounds fallback.
+- **GPT Agent & ChatGPT OAuth:** Working via Local Fallback Bridge (`classes6.dex`).
+- **Agent History, Saved Memory & Usage:** Working locally (`libsqlcipher.so`).
+- **Awesome Cases & Manus Agent (`Connect now`):** Not supported on non-Oppo hardware. Both endpoints require Oppo server-side TrustZone attestation (`101670: x-attest-cert, x-sign-cert and x-sign are required`) via `CryptoengNative` and `com.oplus.matrix`.
+- **System-Level ColorOS Automation:** Skipped gracefully on third-party OEM ROMs.
+
+## Key Architecture Files
+
+- `fallback_build/compat_src/com/oplus/aiassistant/compat/Api33Compat.java` — Android 13–16 compatibility shim (`classes7.dex`).
+- `fallback_build/src/LocalFallbackBridge.java` & `LocalGptAgentFallback.java` — GPT Agent SSE and OAuth fallback bridge (`classes6.dex`).
+- `scripts/patch_android13_compat.py` — Automated smali patcher for `decompiled/base/`.

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mind Pilot Universal — ColorOS AI Assistant APK Android 13–16+</title>
+  <meta name="description" content="Download Oppo Mind Pilot Universal APK (v17.5.18) for any Android 13–16+ phone. Ask Mode (Gemini, Perplexity, GPT), ChatGPT OAuth &amp; local GPT Agent bridge." />
+  <meta name="keywords" content="Mind Pilot, Oppo Mind Pilot, Mind Pilot APK, ColorOS AI Assistant, com.oplus.aiassistant, Mind Pilot Universal, Android 13, Android 14, Android 15, Android 16, GPT Agent APK, Gemini Perplexity GPT Android, non-root ColorOS port" />
+  <meta name="author" content="Arafath Rahman (@smartworldarafath)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#070910" />
+  <link rel="canonical" href="https://smartworldarafath.github.io/Mind_Pilot/" />
+  <link rel="icon" type="image/webp" href="app-icon.webp" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mind Pilot Universal" />
+  <meta property="og:url" content="https://smartworldarafath.github.io/Mind_Pilot/" />
+  <meta property="og:title" content="Mind Pilot Universal — ColorOS AI Assistant APK for Any Android 13–16+" />
+  <meta property="og:description" content="Oppo's Mind Pilot AI Assistant (v17.5.18) patched into one universal APK for Samsung, Xiaomi, Pixel, vivo, Nothing, and Motorola. No root required." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/smartworldarafath/Mind_Pilot/main/assets/banner-overview.png" />
+  <meta property="og:image:width" content="1800" />
+  <meta property="og:image:height" content="960" />
+  <meta property="og:image:alt" content="Mind Pilot Universal overview showing Agent Home and Ask Mode on Android" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mind Pilot Universal — ColorOS AI Assistant APK Android 13–16+" />
+  <meta name="twitter:description" content="Single universal APK for Oppo Mind Pilot (v17.5.18) on Android 13–16+. Gemini, Perplexity, GPT Agent &amp; ChatGPT OAuth with zero root." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/smartworldarafath/Mind_Pilot/main/assets/banner-overview.png" />
+
+  <!-- Schema.org Structured Data (SoftwareApplication, FAQPage, HowTo, BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mind Pilot Universal",
+        "alternateName": ["Oppo Mind Pilot", "com.oplus.aiassistant"],
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Android 13, Android 14, Android 15, Android 16",
+        "softwareVersion": "17.5.18",
+        "url": "https://smartworldarafath.github.io/Mind_Pilot/",
+        "downloadUrl": "https://github.com/smartworldarafath/Mind_Pilot/releases/latest",
+        "codeRepository": "https://github.com/smartworldarafath/Mind_Pilot",
+        "screenshot": [
+          "https://smartworldarafath.github.io/Mind_Pilot/screenshots/01-agent-home.png",
+          "https://smartworldarafath.github.io/Mind_Pilot/screenshots/02-ask-mode.png"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Arafath Rahman",
+          "url": "https://github.com/smartworldarafath"
+        },
+        "description": "Oppo's ColorOS Mind Pilot AI assistant patched to run as a single universal arm64-v8a APK on any Android 13-16+ phone with Ask Mode (Gemini, Perplexity, GPT) and a local GPT Agent fallback bridge.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Install Mind Pilot Universal on Any Android 13+ Phone",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Download the Universal APK",
+            "text": "Download MindPilot-Universal-Android13plus.signed.apk from the latest GitHub Release."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Install Without Split APK Tools",
+            "text": "Open the APK in your file manager or run adb install -r MindPilot-Universal-Android13plus.signed.apk on any arm64-v8a Android 13-16+ device."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Grant Permissions and Sign In",
+            "text": "Allow Notifications and Microphone if prompted, then sign in with ChatGPT OAuth to use GPT Agent mode."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Mind Pilot Universal work on Samsung, Xiaomi, Pixel, vivo, and Nothing phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Mind Pilot Universal merges all split APKs into a single arm64-v8a APK and restores Android 13-16 compatibility guards via Api33Compat so it installs and runs on non-Oppo phones without root."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did the stock Mind Pilot APK fail to parse or crash on Android 13 and Android 14?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stock ColorOS Mind Pilot builds ship with minSdkVersion 35, split APK constraints, and R8-folded SDK_INT checks alongside Java 21 APIs (ClassValue, SequencedCollection, List.addFirst). Mind Pilot Universal lowers minSdkVersion to 33 and restores compatibility shims in classes7.dex."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does GPT Agent work without ColorOS com.oplus.matrix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LocalFallbackBridge and LocalGptAgentFallback in classes6.dex intercept GPT Agent execution when com.oplus.matrix is absent on non-Oppo ROMs, allowing ChatGPT OAuth and SSE streaming to work normally."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do Awesome Cases and Manus Agent show error 101670 on non-Oppo devices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both Awesome Cases and Manus Agent require Oppo server-side TrustZone hardware attestation (x-attest-cert, x-sign-cert, x-sign) backed by Oppo TEE CryptoengNative, which cannot be authenticated on non-Oppo hardware."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Mind Pilot Universal", "item": "https://smartworldarafath.github.io/Mind_Pilot/" },
+          { "@type": "ListItem", "position": 2, "name": "Compatibility", "item": "https://smartworldarafath.github.io/Mind_Pilot/#compatibility" },
+          { "@type": "ListItem", "position": 3, "name": "Technical Patches", "item": "https://smartworldarafath.github.io/Mind_Pilot/#patches" },
+          { "@type": "ListItem", "position": 4, "name": "Install", "item": "https://smartworldarafath.github.io/Mind_Pilot/#install" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #05070d;
+      --surface: rgba(24, 26, 34, 0.78);
+      --surface-solid: #181a22;
+      --rim: rgba(255, 255, 255, 0.16);
+      --lip-top: rgba(255, 255, 255, 0.45);
+      --text: #f5f7fa;
+      --muted: #9e9ea4;
+      --green: #00c216;
+      --green-soft: #00c05a;
+      --blue: #5390f5;
+      --coral: #f07167;
+      --purple: #7e57c2;
+      --radius-card: 24px;
+      --radius-pill: 999px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(60% 45% at 18% 8%, rgba(83, 144, 245, 0.22), transparent 70%),
+        radial-gradient(50% 45% at 85% 14%, rgba(0, 192, 90, 0.16), transparent 70%),
+        radial-gradient(60% 50% at 50% 90%, rgba(126, 87, 194, 0.18), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 20px 72px; }
+    .hero { text-align: center; padding: 20px 0 36px; }
+    .app-icon {
+      width: 104px; height: 104px; border-radius: 26px;
+      background: #f6f8fc; padding: 10px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+    h1 { font-size: clamp(2.1rem, 4.5vw, 3.2rem); margin: 18px 0 10px; letter-spacing: -0.03em; }
+    .lead { max-width: 720px; margin: 0 auto 24px; color: #cbd5e1; font-size: 1.08rem; }
+    .pill-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 14px 0; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 18px; border-radius: var(--radius-pill);
+      background: linear-gradient(180deg, rgba(43, 45, 56, 0.92), rgba(24, 26, 34, 0.96));
+      border: 1px solid var(--rim);
+      box-shadow: inset 0 1px 0 var(--lip-top), 0 8px 24px rgba(0, 0, 0, 0.35);
+      color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.92rem;
+    }
+    .pill:hover { border-color: rgba(255, 255, 255, 0.35); transform: translateY(-1px); }
+    .pill.cta {
+      background: linear-gradient(180deg, #0fd64f, #00c216 58%, #009e12);
+      border-color: rgba(123, 245, 156, 0.65);
+      color: #fff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 10px 30px rgba(0, 194, 22, 0.32);
+    }
+    .tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: var(--radius-pill);
+      background: rgba(28, 30, 38, 0.9); border: 1px solid var(--rim);
+      font-size: 0.8rem; color: #dbeafe;
+    }
+    .screens {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
+      justify-content: center; gap: 28px; margin: 34px 0 48px;
+    }
+    .phone {
+      background: #12141a; padding: 8px; border-radius: 34px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+    .phone img { width: 100%; height: auto; border-radius: 26px; display: block; }
+    .phone figcaption { padding: 10px 8px 4px; font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+    section { margin-top: 44px; }
+    h2 { font-size: 1.55rem; letter-spacing: -0.02em; margin-bottom: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--rim);
+      border-radius: var(--radius-card); padding: 22px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(16px);
+    }
+    .card h3 { margin-top: 0; font-size: 1.1rem; }
+    .card ul { padding-left: 18px; margin: 10px 0 0; color: #cbd5e1; }
+    table {
+      width: 100%; border-collapse: collapse; background: var(--surface);
+      border: 1px solid var(--rim); border-radius: var(--radius-card); overflow: hidden;
+    }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+    th { color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr:last-child td { border-bottom: none; }
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em; white-space: nowrap;
+    }
+    .b-ok { background: rgba(0, 192, 90, 0.18); color: #6ee7b7; border: 1px solid rgba(0, 192, 90, 0.45); }
+    .b-bridge { background: rgba(83, 144, 245, 0.18); color: #93c5fd; border: 1px solid rgba(83, 144, 245, 0.45); }
+    .b-tee { background: rgba(240, 113, 103, 0.18); color: #fca5a5; border: 1px solid rgba(240, 113, 103, 0.45); }
+    details {
+      background: var(--surface); border: 1px solid var(--rim);
+      border-radius: 18px; padding: 14px 18px; margin-bottom: 12px;
+    }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: #cbd5e1; margin: 10px 0 2px; }
+    pre {
+      background: #0b0d14; border: 1px solid var(--rim); border-radius: 16px;
+      padding: 14px 18px; overflow-x: auto; color: #e2e8f0;
+    }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.9em; }
+    footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: var(--muted); font-size: 0.9rem; text-align: center; }
+    footer a { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img class="app-icon" src="app-icon.webp" width="104" height="104" alt="Mind Pilot Universal app icon" />
+      <h1>Mind Pilot Universal</h1>
+      <p class="lead">
+        Oppo's ColorOS AI Assistant (<code>com.oplus.aiassistant</code>, v17.5.18) patched into a single universal
+        <code>arm64-v8a</code> APK for any Android 13, 14, 15, or 16+ device—with Ask Mode (Gemini, Perplexity, GPT)
+        and ChatGPT OAuth via a local GPT Agent bridge. No root required.
+      </p>
+      <div class="pill-row">
+        <span class="tag">Release v17.5.18</span>
+        <span class="tag">Android 13–16+ (API 33–36)</span>
+        <span class="tag">arm64-v8a · 16 KB Aligned</span>
+        <span class="tag">No Root Required</span>
+      </div>
+      <div class="pill-row">
+        <a class="pill cta" href="https://github.com/smartworldarafath/Mind_Pilot/releases/latest">Download Universal APK</a>
+        <a class="pill" href="https://github.com/smartworldarafath/Mind_Pilot">View Source on GitHub</a>
+        <a class="pill" href="#compatibility">Compatibility</a>
+        <a class="pill" href="#faq">FAQ</a>
+      </div>
+    </header>
+
+    <section aria-label="App Screenshots">
+      <div class="screens">
+        <figure class="phone">
+          <img src="screenshots/01-agent-home.png" width="1080" height="2400" loading="eager" alt="Mind Pilot Agent Home screen running on non-Oppo Android" />
+          <figcaption>Agent Mode · Local Fallback Bridge</figcaption>
+        </figure>
+        <figure class="phone">
+          <img src="screenshots/02-ask-mode.png" width="1080" height="2400" loading="eager" alt="Mind Pilot Ask Mode supporting Gemini, Perplexity, and GPT models" />
+          <figcaption>Ask Mode · Gemini, Perplexity &amp; GPT</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>Highlights</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Universal Single-APK</h3>
+          <ul>
+            <li>No Split APKs Installer (SAI) or <code>adb install-multiple</code></li>
+            <li>Merged <code>arm64-v8a</code> native libraries, <code>xxhdpi</code> assets, and locales</li>
+            <li>Uncompressed native libs aligned with <code>zipalign -P 16</code></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Ask Mode &amp; GPT Bridge</h3>
+          <ul>
+            <li>Multi-model chat (<code>@ Gemini</code>, <code>@ Perplexity</code>, <code>@ GPT</code>) with SSE streaming</li>
+            <li>ChatGPT OAuth routed via <code>LocalFallbackBridge</code> (<code>classes6.dex</code>)</li>
+            <li>Local chat history, saved memory, library, and usage limits</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Android 13–16 Compatibility</h3>
+          <ul>
+            <li><code>Api33Compat</code> (<code>classes7.dex</code>) restores 22+ R8-folded SDK checks</li>
+            <li>Backports <code>ClassValue</code>, <code>SequencedCollection</code>, and <code>List.addFirst</code></li>
+            <li>API 33 markdown <code>CodeSpan</code> bounds fallback prevents crashes</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="compatibility">
+      <h2>Compatibility &amp; Honest Limits</h2>
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Status</th><th>Technical Details</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Single-APK Installation</strong></td>
+            <td><span class="badge b-ok">WORKING</span></td>
+            <td>Installs directly on Android 13–16+ (API 33–36) <code>arm64-v8a</code> phones from Samsung, Xiaomi, Pixel, vivo, Nothing, and Motorola.</td>
+          </tr>
+          <tr>
+            <td><strong>Ask Mode (Gemini / Perplexity / GPT)</strong></td>
+            <td><span class="badge b-ok">WORKING</span></td>
+            <td>Full streaming replies, follow-up suggestions, copy, share, and markdown rendering.</td>
+          </tr>
+          <tr>
+            <td><strong>GPT Agent &amp; ChatGPT OAuth</strong></td>
+            <td><span class="badge b-bridge">LOCAL BRIDGE</span></td>
+            <td>Routed through <code>LocalGptAgentFallback</code> and <code>LocalFallbackBridge</code> when <code>com.oplus.matrix</code> is absent.</td>
+          </tr>
+          <tr>
+            <td><strong>Awesome Cases &amp; Manus Agent</strong></td>
+            <td><span class="badge b-tee">TEE LOCKED</span></td>
+            <td>Oppo server endpoints require hardware TrustZone attestation (<code>101670: x-attest-cert, x-sign-cert and x-sign are required</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="patches">
+      <h2>Technical Architecture</h2>
+      <div class="card">
+        <p>
+          Stock Mind Pilot targets <code>minSdkVersion 35</code>, causing R8 to strip runtime checks below Android 15.
+          Mind Pilot Universal restores <code>SDK_INT</code> guards across AndroidX, Material Components, and WorkManager,
+          replaces <code>java.lang.ClassValue</code> in Kotlin reflection cache <code>m20.smali</code> with a
+          <code>ConcurrentHashMap</code>, and injects <code>classes6.dex</code> (<code>LocalFallbackBridge</code>) plus
+          <code>classes7.dex</code> (<code>Api33Compat</code>).
+        </p>
+      </div>
+    </section>
+
+    <section id="install">
+      <h2>Install</h2>
+      <pre><code>adb install -r MindPilot-Universal-Android13plus.signed.apk</code></pre>
+      <p>Requires <strong>Android 13 (API 33) or newer</strong> on a <strong>64-bit (<code>arm64-v8a</code>)</strong> device.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Does Mind Pilot Universal work on Samsung, Xiaomi, Pixel, vivo, and Nothing phones?</summary>
+        <p>Yes. All split APKs are merged into one universal <code>arm64-v8a</code> APK with Android 13–16 compatibility shims in <code>classes7.dex</code>, so it installs and runs without root.</p>
+      </details>
+      <details>
+        <summary>Why did the stock Mind Pilot APK fail to parse or crash on Android 13 and Android 14?</summary>
+        <p>The stock ColorOS package requires <code>minSdkVersion 35</code>, split APK installs, and Java 21 / API 34–35 stdlib APIs (<code>ClassValue</code>, <code>SequencedCollection</code>, <code>List.addFirst</code>). This port lowers <code>minSdkVersion</code> to 33 and backports each API cleanly.</p>
+      </details>
+      <details>
+        <summary>How does GPT Agent work without ColorOS com.oplus.matrix?</summary>
+        <p><code>LocalFallbackBridge.java</code> and <code>LocalGptAgentFallback.java</code> (compiled to <code>classes6.dex</code>) intercept GPT Agent execution so ChatGPT OAuth and SSE streaming function off-ColorOS.</p>
+      </details>
+      <details>
+        <summary>Why do Awesome Cases and Manus Agent return error 101670?</summary>
+        <p>Both endpoints validate Oppo server-side TrustZone certificates (<code>x-attest-cert</code>, <code>x-sign-cert</code>, <code>x-sign</code>) via <code>CryptoengNative</code>, which is hardware-locked to Oppo devices.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>
+        Mind Pilot Universal by <a href="https://github.com/smartworldarafath">@smartworldarafath</a> ·
+        <a href="https://github.com/smartworldarafath/Mind_Pilot">GitHub Repository</a> ·
+        <a href="https://github.com/smartworldarafath/Mind_Pilot/releases/latest">Releases</a> ·
+        <a href="llms.txt">llms.txt</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
