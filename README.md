@@ -28,6 +28,12 @@
   <strong>Oppo Mind Pilot (<code>com.oplus.aiassistant</code>)</strong> — ColorOS AI Assistant universal single APK for Samsung, Xiaomi, Pixel, vivo, Nothing &amp; Motorola (Android 13–16+, No Root).
 </p>
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Mind_Pilot/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Mind_Pilot/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Mind_Pilot/"><img src="https://hits.sh/github.com/smartworldarafath/Mind_Pilot.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Mind_Pilot/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Mind_Pilot?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 <br />
@@ -35,13 +41,6 @@
 <img src="assets/banner-showcase.png" alt="Mind Pilot Agent Mode and Ask Mode screens on non-Oppo Android" width="100%" />
 
 <br />
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Mind_Pilot/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Mind_Pilot/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Mind_Pilot/"><img src="https://hits.sh/github.com/smartworldarafath/Mind_Pilot.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Mind_Pilot/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Mind_Pilot?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## Overview
 
